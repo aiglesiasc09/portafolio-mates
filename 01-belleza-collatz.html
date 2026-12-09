@@ -1,0 +1,72 @@
+<!-- ================= SECCIÓN 01.3: BELLEZA — CONJETURA DE COLLATZ ================= -->
+<section id="belleza-collatz" class="content-section tex-dots" data-section-name="01 · Belleza: Collatz" data-section-color="#0891b2" data-nav-id="que-son">
+  <div class="section-inner">
+    <div class="section-head">
+      <span class="section-kicker">01 · Belleza matemática · Ejemplo 2</span>
+      <h2 class="section-title">La Conjetura de Collatz: el juego de primaria sin resolver</h2>
+      <p class="section-lead">
+        Elige cualquier número natural y aplica dos reglas que se aprenden en diez segundos. Todo
+        parece caer inevitablemente hasta el <strong>1</strong>… pero desde 1937 nadie ha conseguido
+        demostrar si todos llegan o si existe algún número rebelde que escape.
+      </p>
+    </div>
+
+    <div class="collatz-rules-row">
+      <div class="rule-card even">
+        <span class="rule-tag">Regla 1 · Si es PAR</span>
+        <h3>Divide entre 2</h3>
+        <p><code>n → n / 2</code> · El número cae rápido hacia abajo.</p>
+      </div>
+      <div class="rule-card odd">
+        <span class="rule-tag">Regla 2 · Si es IMPAR</span>
+        <h3>Multiplica por 3 y suma 1</h3>
+        <p><code>n → 3n + 1</code> · El número pega un salto hacia arriba.</p>
+      </div>
+      <div class="rule-card mystery">
+        <span class="rule-tag">El gran misterio</span>
+        <h3>¿Todos llegan al 1?</h3>
+        <p>Comprobado con trillones de números, pero sigue sin demostración matemática.</p>
+      </div>
+    </div>
+
+    <div class="collatz-lab">
+      <div class="lab-controls">
+        <div class="slider-group">
+          <div class="slider-label-row">
+            <label for="collatzSlider">Prueba cualquier número del 1 al 100:</label>
+            <input type="number" id="collatzNumber" class="collatz-number-input" min="1" max="100" value="27" aria-label="Número inicial de Collatz" />
+          </div>
+          <input type="range" id="collatzSlider" class="collatz-slider" min="1" max="100" value="27" />
+        </div>
+
+        <div class="presets-group" aria-label="Números recomendados">
+          <span class="presets-label">Prueba estos:</span>
+          <button type="button" class="preset-btn" data-collatz="6">6</button>
+          <button type="button" class="preset-btn" data-collatz="7">7</button>
+          <button type="button" class="preset-btn active" data-collatz="27">27 🔥</button>
+          <button type="button" class="preset-btn" data-collatz="54">54</button>
+          <button type="button" class="preset-btn" data-collatz="97">97</button>
+        </div>
+      </div>
+
+      <div class="collatz-stats">
+        <div class="stat-box"><span>Número inicial</span><strong id="statStart">27</strong></div>
+        <div class="stat-box" style="background: #ecfeff;"><span>Pasos hasta el 1</span><strong id="statSteps">111</strong></div>
+        <div class="stat-box" style="background: #fff1f2;"><span>Pico máximo alcanzado</span><strong id="statPeak">9.232</strong></div>
+        <div class="stat-box" style="background: #f0fdf4;"><span>Saltos impar / caídas par</span><strong id="statSplit">41 / 70</strong></div>
+      </div>
+
+      <div class="collatz-chart-wrap" id="collatzChartWrap" aria-label="Gráfica de la trayectoria de Collatz"></div>
+
+      <div class="sequence-box-head">
+        <h4>Recorrido paso a paso hasta aterrizar en el 1</h4>
+        <div class="legend-inline">
+          <span><i class="legend-dot" style="background:#dff5ff;"></i>Par (÷2)</span>
+          <span><i class="legend-dot" style="background:#ffe4e6;"></i>Impar (×3+1)</span>
+          <span><i class="legend-dot" style="background:#c4f554;"></i>Meta (1)</span>
+        </div>
+      </div>
+      <div class="sequence-chain" id="collatzChain"></div>
+    </div>
+  </div>
+</section>

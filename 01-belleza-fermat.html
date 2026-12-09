@@ -1,0 +1,125 @@
+<!-- ================= SECCIÓN 01.2: BELLEZA — FERMAT ================= -->
+<section id="belleza-fermat" class="content-section tex-grid" data-section-name="01 · Belleza: Fermat" data-section-color="#ea580c" data-nav-id="que-son">
+  <div class="section-inner">
+    <div class="section-head">
+      <span class="section-kicker">01 · Belleza matemática · Ejemplo 1</span>
+      <h2 class="section-title">El Último Teorema de Fermat: un enigma de 358 años</h2>
+      <p class="section-lead">
+        Hay ideas en matemáticas que caben en una sola línea y cualquier estudiante de la ESO
+        entiende en un minuto, pero esconden uno de los viajes intelectuales más épicos de la historia.
+      </p>
+    </div>
+
+    <div class="beauty-grid">
+      <article class="story-card">
+        <div class="equation-hero-pill">
+          xⁿ + yⁿ = zⁿ
+          <span>¿Soluciones enteras para n &gt; 2? ¡NINGUNA!</span>
+        </div>
+
+        <p>
+          Con <strong>n = 2</strong> estamos en terreno conocido: es el <strong>teorema de Pitágoras</strong>
+          (<code>x² + y² = z²</code>). Encontrar números enteros que lo cumplan es facilísimo y hay
+          <strong>infinitas ternas pitagóricas</strong>, como <code>3² + 4² = 5²</code> o
+          <code>5² + 12² = 13²</code>. Geométricamente, dos cuadrados de lados enteros encajan a la
+          perfección para formar un tercer cuadrado.
+        </p>
+
+        <p>
+          Pero si subimos solo un peldaño el exponente (<strong>n = 3</strong>, cubos:
+          <code>x³ + y³ = z³</code>) o cualquier <strong>n &gt; 2</strong>, la magia desaparece de golpe:
+          <strong>no existe ni una sola combinación de números enteros positivos</strong> que funcione.
+        </p>
+
+        <div class="fermat-margin-note">
+          <strong>La nota en el margen más famosa de la historia (1637)</strong>
+          <p>
+            «He encontrado una demostración verdaderamente maravillosa de esta proposición, pero
+            este margen es demasiado estrecho para contenerla.» — Pierre de Fermat
+          </p>
+        </div>
+
+        <p>
+          Durante más de tres siglos, los mayores genios intentaron probarlo sin éxito. En
+          <strong>1995</strong>, <strong>Andrew Wiles</strong> —que había soñado con resolverlo desde
+          los 10 años— cerró el misterio conectando áreas modernísimas de la geometría y la teoría de
+          números en más de 100 páginas.
+        </p>
+
+        <div class="timeline-mini">
+          <div class="t-chip"><b>1637</b><span>Fermat escribe el reto en el margen de su libro de Diofanto.</span></div>
+          <div class="t-chip"><b>358 años</b><span>Impulsó el nacimiento de nuevas ramas enteras del álgebra.</span></div>
+          <div class="t-chip"><b>1995</b><span>Andrew Wiles publica la demostración definitiva.</span></div>
+        </div>
+      </article>
+
+      <div class="fermat-visual-stack">
+        <div class="diagram-card">
+          <div class="diagram-card-head">
+            <strong style="font-family: 'Space Grotesk', sans-serif;">Caso n = 2 · Triángulos rectángulos</strong>
+            <span class="status-badge status-ok">✓ Infinitas soluciones</span>
+          </div>
+          <svg viewBox="0 0 430 235" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Triángulo rectángulo 3-4-5 con cuadrados de 9, 16 y 25">
+            <rect x="65" y="92" width="54" height="54" fill="#FFD23F" stroke="#181825" stroke-width="2.2"/>
+            <g stroke="#181825" stroke-opacity="0.3" stroke-width="1">
+              <line x1="83" y1="92" x2="83" y2="146"/><line x1="101" y1="92" x2="101" y2="146"/>
+              <line x1="65" y1="110" x2="119" y2="110"/><line x1="65" y1="128" x2="119" y2="128"/>
+            </g>
+            <text x="74" y="124" fill="#181825" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">3²=9</text>
+
+            <rect x="119" y="146" width="72" height="72" fill="#7DD3FC" stroke="#181825" stroke-width="2.2"/>
+            <g stroke="#181825" stroke-opacity="0.3" stroke-width="1">
+              <line x1="137" y1="146" x2="137" y2="218"/><line x1="155" y1="146" x2="155" y2="218"/><line x1="173" y1="146" x2="173" y2="218"/>
+              <line x1="119" y1="164" x2="191" y2="164"/><line x1="119" y1="182" x2="191" y2="182"/><line x1="119" y1="200" x2="191" y2="200"/>
+            </g>
+            <text x="131" y="187" fill="#181825" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">4²=16</text>
+
+            <polygon points="119,92 191,146 245,74 173,20" fill="#C4F554" stroke="#181825" stroke-width="2.2" stroke-linejoin="round"/>
+            <text x="155" y="85" fill="#181825" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">5² = 25</text>
+
+            <polygon points="119,92 119,146 191,146" fill="#FF5E5B" stroke="#181825" stroke-width="2.4" stroke-linejoin="round"/>
+            <rect x="119" y="136" width="10" height="10" stroke="#181825" stroke-width="1.6" fill="#FFFFFF"/>
+
+            <rect x="262" y="96" width="152" height="92" rx="14" fill="#F8FAFC" stroke="#181825" stroke-width="2"/>
+            <text x="278" y="122" fill="#4F46E5" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">TERNAS ENTERAS:</text>
+            <text x="278" y="144" fill="#181825" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="700">3² + 4² = 5²</text>
+            <text x="278" y="164" fill="#181825" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="700">5² + 12² = 13²</text>
+            <text x="278" y="181" fill="#059669" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">9 + 16 = 25 ✓</text>
+          </svg>
+          <p class="diagram-caption">Las 9 piezas amarillas y las 16 azules cubren exactamente las 25 del cuadrado verde.</p>
+        </div>
+
+        <div class="diagram-card" style="background: #fff1f2;">
+          <div class="diagram-card-head">
+            <strong style="font-family: 'Space Grotesk', sans-serif;">Caso n = 3 (y mayores) · Cubos imposibles</strong>
+            <span class="status-badge status-no">✕ 0 soluciones enteras</span>
+          </div>
+          <svg viewBox="0 0 430 142" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dos cubos cuya suma nunca forma un cubo entero">
+            <g transform="translate(26, 36)">
+              <polygon points="30,0 60,15 30,30 0,15" fill="#FDE047" stroke="#181825" stroke-width="2" stroke-linejoin="round"/>
+              <polygon points="0,15 30,30 30,68 0,53" fill="#FACC15" stroke="#181825" stroke-width="2" stroke-linejoin="round"/>
+              <polygon points="60,15 30,30 30,68 60,53" fill="#EAB308" stroke="#181825" stroke-width="2" stroke-linejoin="round"/>
+              <text x="19" y="88" fill="#181825" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">x³</text>
+            </g>
+            <text x="108" y="79" fill="#181825" font-family="Space Grotesk, sans-serif" font-size="28" font-weight="700">+</text>
+            <g transform="translate(142, 26)">
+              <polygon points="38,0 76,19 38,38 0,19" fill="#7DD3FC" stroke="#181825" stroke-width="2" stroke-linejoin="round"/>
+              <polygon points="0,19 38,38 38,82 0,63" fill="#38BDF8" stroke="#181825" stroke-width="2" stroke-linejoin="round"/>
+              <polygon points="76,19 38,38 38,82 76,63" fill="#0284C7" stroke="#181825" stroke-width="2" stroke-linejoin="round"/>
+              <text x="28" y="100" fill="#181825" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">y³</text>
+            </g>
+            <circle cx="256" cy="72" r="21" fill="#FF5E5B" stroke="#181825" stroke-width="2.4"/>
+            <text x="246" y="80" fill="#FFFFFF" font-family="Space Grotesk, sans-serif" font-size="25" font-weight="700">≠</text>
+            <g transform="translate(298, 16)">
+              <polygon points="46,0 92,23 46,46 0,23" fill="#E9D5FF" stroke="#181825" stroke-width="2" stroke-dasharray="5 3" stroke-linejoin="round"/>
+              <polygon points="0,23 46,46 46,96 0,73" fill="#C084FC" fill-opacity="0.7" stroke="#181825" stroke-width="2" stroke-dasharray="5 3" stroke-linejoin="round"/>
+              <polygon points="92,23 46,46 46,96 92,73" fill="#9333EA" fill-opacity="0.7" stroke="#181825" stroke-width="2" stroke-dasharray="5 3" stroke-linejoin="round"/>
+              <text x="36" y="114" fill="#181825" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">z³</text>
+            </g>
+          </svg>
+          <p class="diagram-caption">Nunca podrás fundir dos cubos de lados enteros para formar un tercer cubo exacto (ni para n = 4, 5, 6…).</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
