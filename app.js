@@ -21,7 +21,7 @@
   /* Carga todas las secciones en orden y las ensambla en una sola página lineal */
   Promise.all(
     SECTION_FILES.map(function (file) {
-      return fetch('./secciones/' + file).then(function (res) {
+      return fetch('./' + file).then(function (res) {
         if (!res.ok) throw new Error('No se pudo cargar ' + file);
         return res.text();
       });
