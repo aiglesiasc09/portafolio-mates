@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portafolio Docente · Álvaro Iglesias</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./estilos.css" />
+</head>
+
+<body>
+
+  <!-- ================= BARRA SUPERIOR FIJA CON ÚNICO MENÚ DESPLEGABLE ================= -->
+  <header class="navbar">
+    <div class="progress-bar" id="progressBar"></div>
+    <div class="nav-inner">
+      <a href="#inicio" class="brand smooth-link">
+        <span class="brand-badge">∑</span>
+        <span>
+          Portafolio Docente · Mates
+          <small>Álvaro Iglesias · UEx</small>
+        </span>
+      </a>
+
+      <div class="nav-right">
+        <span class="current-section-pill" aria-live="polite">
+          <span class="current-dot" id="currentDot"></span>
+          <span id="currentSectionLabel">Inicio</span>
+        </span>
+
+        <div class="dropdown" id="navDropdown">
+          <input type="checkbox" id="menuToggle" class="menu-toggle-checkbox" aria-hidden="true" />
+          <label for="menuToggle" class="dropdown-toggle" id="menuToggleLabel" role="button" tabindex="0">
+            <span>☰ Secciones</span>
+            <span class="dropdown-chevron">▼</span>
+          </label>
+
+          <nav class="dropdown-menu" id="dropdownMenu" aria-label="Índice de secciones">
+            <div class="dropdown-header">Desplázate a una sección</div>
+
+            <a href="#que-son" class="dropdown-link smooth-link">
+              <span class="item-dot" style="background: var(--c-que-son);">01</span>
+              <span class="item-text"><strong>¿Qué son las matemáticas?</strong><span>Mi interpretación y belleza matemática</span></span>
+            </a>
+            <a href="#actividades" class="dropdown-link smooth-link">
+              <span class="item-dot" style="background: var(--c-actividades);">02</span>
+              <span class="item-text"><strong>Actividades didácticas</strong><span>Propuestas de aula y metodologías activas</span></span>
+            </a>
+            <a href="#geogebra" class="dropdown-link smooth-link">
+              <span class="item-dot" style="background: var(--c-geogebra);">03</span>
+              <span class="item-text"><strong>GeoGebra</strong><span>Applets dinámicos y visualización</span></span>
+            </a>
+            <a href="#codex" class="dropdown-link smooth-link">
+              <span class="item-dot" style="background: var(--c-codex);">04</span>
+              <span class="item-text"><strong>Codex</strong><span>Programación, IA y recursos digitales</span></span>
+            </a>
+            <a href="#problemas" class="dropdown-link smooth-link">
+              <span class="item-dot" style="background: var(--c-problemas); color: var(--ink);">05</span>
+              <span class="item-text"><strong>Problemas de matemáticas</strong><span>Retos, heurísticas y resolución</span></span>
+            </a>
+            <a href="#recta-real" class="dropdown-link smooth-link">
+              <span class="item-dot" style="background: var(--c-recta);">06</span>
+              <span class="item-text"><strong>Recta real</strong><span>Orden, intervalos e irracionales en ℝ</span></span>
+            </a>
+            <a href="#polinomicas" class="dropdown-link smooth-link">
+              <span class="item-dot" style="background: var(--c-polinomicas);">07</span>
+              <span class="item-text"><strong>Funciones polinómicas</strong><span>Gráficas, raíces y modelización</span></span>
+            </a>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= CONTENEDOR DONDE SE CARGAN TODAS LAS SECCIONES EN ORDEN ================= -->
+  <main id="app-content">
+    <div class="loading-box" id="loadingBox">
+      Cargando secciones del portafolio...
+    </div>
+  </main>
+
+  <!-- ================= PIE DE PÁGINA ================= -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <p><strong>Metodología y Aprendizaje de las Matemáticas</strong></p>
+        <p>Álvaro Iglesias · Universidad de Extremadura · Curso 2026/2027</p>
+      </div>
+      <a href="#inicio" class="btn-secondary smooth-link">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+  <a href="#inicio" class="back-top-btn smooth-link" id="backTopBtn" aria-label="Volver arriba">↑</a>
+
+  <script src="./app.js"></script>
+</body>
+</html>
