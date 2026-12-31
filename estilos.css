@@ -1425,3 +1425,499 @@ body {
     height: 440px;
   }
 }
+
+
+/* ==========================================================================
+   SECCIÓN 05: ACOMODACIÓN Y RESOLUCIÓN DE PROBLEMAS (4 DIAPOSITIVAS)
+   ========================================================================== */
+
+.prob-slide-1 { background-color: #fffbeb; }
+.prob-slide-2 { background-color: #fefce8; }
+.prob-slide-3 { background-color: #fff7ed; }
+.prob-slide-4 { background-color: #fef3c7; }
+
+.prob-kicker { background: #f59e0b !important; color: var(--ink) !important; }
+.prob-kicker-warm { background: #d97706 !important; color: #ffffff !important; }
+.prob-kicker-orange { background: #ea580c !important; color: #ffffff !important; }
+.prob-kicker-deep { background: #b45309 !important; color: #ffffff !important; }
+
+/* --- Diapositiva 1: Manifiesto y esquema del camino sobre el vacío --- */
+.prob-manifesto-card {
+  background: var(--white);
+  border: 2.5px solid var(--ink);
+  border-radius: 24px;
+  box-shadow: 7px 7px 0 var(--ink);
+  padding: 32px 34px;
+  position: relative;
+  overflow: hidden;
+}
+
+.prob-manifesto-card::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 10px;
+  background: linear-gradient(90deg, #f59e0b, #fb923c, #ffd23f, #10b981);
+  border-bottom: 2px solid var(--ink);
+}
+
+.prob-quote-mark {
+  display: block;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 3.4rem;
+  line-height: 0.7;
+  color: #f59e0b;
+  margin-top: 8px;
+  margin-bottom: 12px;
+}
+
+.prob-manifesto-body {
+  display: grid;
+  gap: 16px;
+  font-size: 1.06rem;
+  line-height: 1.78;
+  color: var(--ink);
+}
+
+.prob-manifesto-body p strong {
+  background: #fef08a;
+  padding: 0 5px;
+  border-radius: 5px;
+}
+
+.prob-bridge-visual {
+  margin-top: 26px;
+  padding-top: 22px;
+  border-top: 2px dashed rgba(24,24,37,0.18);
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 18px;
+}
+
+.bridge-node {
+  border: 2.2px solid var(--ink);
+  border-radius: 15px;
+  padding: 12px 18px;
+  box-shadow: 3.5px 3.5px 0 var(--ink);
+  text-align: center;
+  min-width: 175px;
+}
+
+.bridge-node span {
+  display: block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--ink-soft);
+}
+
+.bridge-node strong {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.02rem;
+  color: var(--ink);
+}
+
+.node-start { background: #dff5ff; }
+.node-end { background: var(--lime); }
+
+.bridge-span {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  text-align: center;
+}
+
+.bridge-pill {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1.8px solid var(--ink);
+  background: #fef9c3;
+  color: var(--ink);
+}
+
+.bridge-line {
+  width: 100%;
+  height: 3px;
+  background: repeating-linear-gradient(90deg, var(--ink) 0, var(--ink) 8px, transparent 8px, transparent 14px);
+  position: relative;
+}
+
+.bridge-line::after {
+  content: "▶";
+  position: absolute;
+  right: -4px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.85rem;
+  color: var(--ink);
+}
+
+.bridge-span small {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 0.8rem;
+  color: #b45309;
+}
+
+/* --- Diapositiva 2: Tabla del PCM en texto --- */
+.pcm-table-card {
+  background: var(--white);
+  border: 2.5px solid var(--ink);
+  border-radius: 24px;
+  box-shadow: 7px 7px 0 var(--ink);
+  padding: 24px 26px;
+  border-top: 10px solid #f59e0b;
+}
+
+.pcm-table-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.pcm-table-head strong {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.2rem;
+  color: var(--ink);
+}
+
+.pcm-chip {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 4px 11px;
+  border-radius: 999px;
+  border: 1.8px solid var(--ink);
+  background: #fef9c3;
+}
+
+.pcm-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 2.2px solid var(--ink);
+  border-radius: 15px;
+}
+
+.pcm-table {
+  width: 100%;
+  min-width: 640px;
+  border-collapse: collapse;
+  background: var(--white);
+  font-size: 0.93rem;
+}
+
+.pcm-table thead th {
+  background: #181825;
+  color: #ffffff;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-align: left;
+  padding: 13px 16px;
+  border-bottom: 2.2px solid var(--ink);
+}
+
+.pcm-table td,
+.pcm-table tbody th {
+  padding: 10px 15px;
+  border-bottom: 1.5px solid rgba(24,24,37,0.16);
+  border-right: 1.5px solid rgba(24,24,37,0.14);
+  vertical-align: middle;
+  color: var(--ink);
+}
+
+.pcm-table td:last-child {
+  border-right: none;
+}
+
+.pcm-table tr:last-child td,
+.pcm-table tr:last-child th {
+  border-bottom: none;
+}
+
+.pcm-stage-cell {
+  width: 190px;
+  text-align: left;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1rem;
+  border-right: 2px solid var(--ink) !important;
+  border-bottom: 2px solid var(--ink) !important;
+}
+
+.pcm-stage-num {
+  display: inline-grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 7px;
+  border: 1.8px solid var(--ink);
+  background: var(--white);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.74rem;
+  font-weight: 700;
+  margin-right: 8px;
+  vertical-align: middle;
+}
+
+.st-prep { background: #e0f2fe; }
+.st-inc { background: #ede9fe; }
+.st-ilu { background: #fef08a; }
+.st-ver { background: #dcfce7; }
+
+.pcm-sub-cell {
+  width: 240px;
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  background: #fafafa;
+  border-right: 1.8px solid rgba(24,24,37,0.22) !important;
+}
+
+.pcm-highlight-row td {
+  background: #fcfcfd;
+  border-bottom: 2px solid var(--ink) !important;
+}
+
+.pcm-phase-note {
+  font-style: italic;
+  color: var(--ink-soft) !important;
+  font-size: 0.91rem;
+}
+
+.pcm-table-foot {
+  margin-top: 14px;
+  font-size: 0.86rem;
+  color: var(--ink-soft);
+}
+
+/* --- Diapositiva 3: Las 4 etapas de Pólya --- */
+.polya-premise-banner {
+  background: #181825;
+  color: #f8fafc;
+  border: 2.5px solid var(--ink);
+  border-radius: 20px;
+  box-shadow: 6px 6px 0 #f59e0b;
+  padding: 22px 26px;
+  margin-bottom: 26px;
+}
+
+.premise-tag {
+  display: inline-block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--lime);
+  color: var(--ink);
+  margin-bottom: 10px;
+}
+
+.polya-premise-banner p {
+  font-size: 1.04rem;
+  line-height: 1.68;
+  color: #f1f5f9;
+}
+
+.polya-stages-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.stage-detail-card {
+  background: var(--white);
+  border: 2.5px solid var(--ink);
+  border-radius: 22px;
+  box-shadow: var(--shadow-hard);
+  padding: 24px 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  position: relative;
+  overflow: hidden;
+}
+
+.stage-detail-card::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 8px;
+  border-bottom: 2px solid var(--ink);
+}
+
+.sd-1::before { background: #38bdf8; }
+.sd-2::before { background: #f59e0b; }
+.sd-3::before { background: #ec4899; }
+.sd-4::before { background: #10b981; }
+
+.stage-detail-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+.stage-badge-num {
+  width: 36px;
+  height: 36px;
+  border-radius: 11px;
+  border: 2px solid var(--ink);
+  box-shadow: 2.5px 2.5px 0 var(--ink);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.9rem;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.sd-1 .stage-badge-num { background: #dff5ff; }
+.sd-2 .stage-badge-num { background: #fef08a; }
+.sd-3 .stage-badge-num { background: #ffe4ef; }
+.sd-4 .stage-badge-num { background: #d9f99d; }
+
+.stage-detail-head h3 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.25rem;
+  color: var(--ink);
+}
+
+.stage-detail-card p {
+  font-size: 0.96rem;
+  color: var(--ink-soft);
+  line-height: 1.72;
+}
+
+.stage-detail-card p strong {
+  color: var(--ink);
+}
+
+/* --- Diapositiva 4: Más información y enlaces interactivos en azul --- */
+.sources-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  align-items: stretch;
+}
+
+.source-card {
+  background: var(--white);
+  border: 2.5px solid var(--ink);
+  border-radius: 22px;
+  box-shadow: var(--shadow-hard);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.source-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 7px 7px 0 var(--ink);
+}
+
+.source-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.source-tag {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 8px;
+  border: 1.8px solid var(--ink);
+}
+
+.st-einstein { background: #dff5ff; }
+.st-poincare { background: #fef08a; }
+.st-encuesta { background: #ffe4ef; }
+
+.source-year {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--ink-soft);
+}
+
+.source-card h3 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.25rem;
+  color: var(--ink);
+}
+
+.source-card p {
+  font-size: 0.96rem;
+  color: var(--ink-soft);
+  line-height: 1.72;
+}
+
+/* Enlace interactivo en azul para palabras "artículo" / "texto" */
+.inline-doc-link {
+  color: #2563eb;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+  padding: 1px 4px;
+  border-radius: 5px;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.inline-doc-link::after {
+  content: " ↗";
+  font-size: 0.8em;
+  display: inline-block;
+}
+
+.inline-doc-link:hover {
+  background-color: #dbeafe;
+  color: #1d4ed8;
+}
+
+@media (max-width: 960px) {
+  .polya-stages-grid,
+  .sources-grid {
+    grid-template-columns: 1fr;
+  }
+  .prob-bridge-visual {
+    grid-template-columns: 1fr;
+  }
+  .bridge-line {
+    width: 3px;
+    height: 28px;
+    background: repeating-linear-gradient(180deg, var(--ink) 0, var(--ink) 6px, transparent 6px, transparent 11px);
+  }
+  .bridge-line::after {
+    content: "▼";
+    right: auto;
+    left: 50%;
+    top: auto;
+    bottom: -6px;
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 680px) {
+  .prob-manifesto-card,
+  .pcm-table-card,
+  .stage-detail-card,
+  .source-card {
+    padding: 20px 16px;
+  }
+}
