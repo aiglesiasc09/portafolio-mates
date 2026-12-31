@@ -3,25 +3,117 @@
   <div class="section-inner">
     <div class="section-head">
       <span class="section-kicker">03 · Geometría dinámica</span>
-      <h2 class="section-title">GeoGebra</h2>
-      <p class="section-lead">La visualización dinámica permite manipular parámetros, comprobar conjeturas y descubrir invariantes antes de demostrar resultados formalmente.</p>
+      <h2 class="section-title">GeoGebra: ver, mover y demostrar</h2>
+      <p class="section-lead">
+        GeoGebra convierte los teoremas en construcciones vivas que se pueden girar, desplegar y
+        arrastrar en tiempo real. A continuación recojo <strong>4 construcciones prácticas</strong>
+        elaboradas para entender la geometría desde la experimentación visual. Pulsa en cualquiera
+        de las tarjetas para interactuar directamente con ella.
+      </p>
     </div>
-    <div class="slots-grid">
-      <article class="slot-card wide">
-        <div class="slot-header"><h3 class="slot-title">Construcción interactiva principal</h3><span class="slot-tag">Applet embebido</span></div>
-        <!-- HUECO 2A: Pega aquí un <iframe class="embed-frame" src="..."> de GeoGebra -->
-        <div class="empty-zone tall"><strong>Espacio preparado para incrustar tu applet de GeoGebra</strong><span>Pega aquí el iframe exportado desde GeoGebra o un enlace con botón.</span><code>HUECO 2A</code></div>
-      </article>
-      <article class="slot-card">
-        <div class="slot-header"><h3 class="slot-title">Guía de exploración</h3><span class="slot-tag">Preguntas guía</span></div>
-        <!-- HUECO 2B -->
-        <div class="empty-zone"><strong>Consignas y preguntas para orientar al alumnado</strong><code>HUECO 2B</code></div>
-      </article>
-      <article class="slot-card">
-        <div class="slot-header"><h3 class="slot-title">Más construcciones</h3><span class="slot-tag">Colección</span></div>
-        <!-- HUECO 2C -->
-        <div class="empty-zone"><strong>Enlaces o capturas de otros recursos en GeoGebra</strong><code>HUECO 2C</code></div>
-      </article>
+
+    <!-- Selector visual con las 4 construcciones -->
+    <div class="ggb-selector-grid" id="ggbSelectorGrid" role="tablist" aria-label="Construcciones de GeoGebra">
+      <button type="button" class="ggb-tab-card active" role="tab" aria-selected="true" data-ggb-idx="0">
+        <div class="ggb-thumb-wrap">
+          <img src="./ggb-prisma.png" alt="Vista previa del prisma regular 3D desplegable" loading="lazy" />
+          <span class="ggb-num">01</span>
+        </div>
+        <div class="ggb-tab-info">
+          <span class="ggb-tab-tag">3D · Poliedros</span>
+          <h4>Prisma desplegable de base variable</h4>
+        </div>
+      </button>
+
+      <button type="button" class="ggb-tab-card" role="tab" aria-selected="false" data-ggb-idx="1">
+        <div class="ggb-thumb-wrap">
+          <img src="./ggb-angulos.png" alt="Vista previa de la suma de los ángulos de un triángulo" loading="lazy" />
+          <span class="ggb-num">02</span>
+        </div>
+        <div class="ggb-tab-info">
+          <span class="ggb-tab-tag">Triángulos · 180°</span>
+          <h4>Suma de los ángulos de un triángulo</h4>
+        </div>
+      </button>
+
+      <button type="button" class="ggb-tab-card" role="tab" aria-selected="false" data-ggb-idx="2">
+        <div class="ggb-thumb-wrap">
+          <img src="./ggb-pitagoras.png" alt="Vista previa de la demostración del teorema de Pitágoras" loading="lazy" />
+          <span class="ggb-num">03</span>
+        </div>
+        <div class="ggb-tab-info">
+          <span class="ggb-tab-tag">Áreas · Pitágoras</span>
+          <h4>Teorema de Pitágoras en acción</h4>
+        </div>
+      </button>
+
+      <button type="button" class="ggb-tab-card" role="tab" aria-selected="false" data-ggb-idx="3">
+        <div class="ggb-thumb-wrap">
+          <img src="./ggb-tales.png" alt="Vista previa de dos formas de construir un triángulo rectángulo" loading="lazy" />
+          <span class="ggb-num">04</span>
+        </div>
+        <div class="ggb-tab-info">
+          <span class="ggb-tab-tag">2.º Teorema de Tales</span>
+          <h4>Construir un triángulo rectángulo</h4>
+        </div>
+      </button>
+    </div>
+
+    <!-- Escenario interactivo principal -->
+    <div class="ggb-stage-card" id="ggbStageCard">
+      <div class="ggb-stage-top">
+        <div>
+          <span class="ggb-active-pill" id="ggbActivePill">Construcción 1 de 4 · 3D y Desarrollo plano</span>
+          <h3 class="ggb-stage-title" id="ggbStageTitle">Prisma regular de base variable y desarrollo plano en 3D</h3>
+        </div>
+        <div class="ggb-stage-actions">
+          <button type="button" class="ggb-btn-ghost" id="ggbResetBtn" title="Volver a cargar la construcción inicial">
+            ↻ Reiniciar vista
+          </button>
+          <a
+            href="https://www.geogebra.org/classic/xkgjxf6y"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="ggb-btn-open"
+            id="ggbOpenLink"
+          >
+            Abrir en GeoGebra ↗
+          </a>
+        </div>
+      </div>
+
+      <!-- Iframe interactivo embebido -->
+      <div class="ggb-frame-shell">
+        <iframe
+          id="ggbIframe"
+          class="ggb-iframe"
+          src="https://www.geogebra.org/material/iframe/id/xkgjxf6y"
+          title="Construcción interactiva en GeoGebra"
+          allowfullscreen
+          loading="lazy"
+        ></iframe>
+      </div>
+
+      <!-- Explicación didáctica + Guía de exploración -->
+      <div class="ggb-info-grid">
+        <div class="ggb-explain-box">
+          <span class="ggb-mini-label">¿Qué muestra esta construcción?</span>
+          <p id="ggbDescription"></p>
+        </div>
+
+        <div class="ggb-guide-box">
+          <span class="ggb-mini-label guide">Qué explorar en el aula</span>
+          <ul class="ggb-guide-list" id="ggbGuideList"></ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Reflexión didáctica de cierre -->
+    <div class="ggb-takeaway">
+      <strong>El valor de la «prueba del arrastre»:</strong> en GeoGebra no basta con dibujar una
+      figura que «parezca» correcta; hay que construirla respetando sus propiedades geométricas para
+      que siga cumpliéndose al mover cualquier vértice. Eso ayuda al alumnado a dar el salto desde
+      un caso particular hacia la demostración general.
     </div>
   </div>
 </section>

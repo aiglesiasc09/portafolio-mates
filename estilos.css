@@ -1117,3 +1117,310 @@ body {
     padding: 18px 16px;
   }
 }
+
+
+/* ==========================================================================
+   SECCIÓN 03: GALERÍA Y VISOR INTERACTIVO DE GEOGEBRA
+   ========================================================================== */
+
+.ggb-selector-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.ggb-tab-card {
+  text-align: left;
+  background: var(--white);
+  border: 2.5px solid var(--ink);
+  border-radius: 18px;
+  box-shadow: 4px 4px 0 var(--ink);
+  padding: 10px 10px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  cursor: pointer;
+  font-family: inherit;
+  color: var(--ink);
+  transition: transform 0.16s ease, box-shadow 0.16s ease, background-color 0.16s ease;
+}
+
+.ggb-tab-card:hover {
+  transform: translate(-2px, -3px);
+  box-shadow: 6px 6px 0 var(--ink);
+}
+
+.ggb-tab-card.active {
+  background: #fef9c3;
+  box-shadow: 6px 6px 0 #0ea5e9;
+  transform: translateY(-2px);
+}
+
+.ggb-thumb-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  border-radius: 11px;
+  border: 2px solid var(--ink);
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.ggb-thumb-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.ggb-num {
+  position: absolute;
+  top: 7px;
+  left: 7px;
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  border: 2px solid var(--ink);
+  background: var(--lime);
+  color: var(--ink);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.78rem;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+}
+
+.ggb-tab-card.active .ggb-num {
+  background: #0ea5e9;
+  color: #ffffff;
+}
+
+.ggb-tab-info {
+  padding: 0 4px;
+}
+
+.ggb-tab-tag {
+  display: inline-block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #0369a1;
+  margin-bottom: 3px;
+}
+
+.ggb-tab-info h4 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.96rem;
+  line-height: 1.25;
+  color: var(--ink);
+}
+
+/* Visor principal de GeoGebra */
+.ggb-stage-card {
+  background: var(--white);
+  border: 2.5px solid var(--ink);
+  border-radius: 24px;
+  box-shadow: 7px 7px 0 var(--ink);
+  padding: 24px 26px;
+  border-top: 10px solid #0ea5e9;
+}
+
+.ggb-stage-top {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.ggb-active-pill {
+  display: inline-block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.73rem;
+  font-weight: 700;
+  padding: 4px 11px;
+  border-radius: 999px;
+  border: 1.8px solid var(--ink);
+  background: #dff5ff;
+  color: #0369a1;
+  margin-bottom: 8px;
+}
+
+.ggb-stage-title {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(1.25rem, 2.4vw, 1.65rem);
+  line-height: 1.2;
+}
+
+.ggb-stage-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.ggb-btn-ghost,
+.ggb-btn-open {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 15px;
+  border-radius: 11px;
+  border: 2.2px solid var(--ink);
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 0.88rem;
+  text-decoration: none;
+  box-shadow: 3px 3px 0 var(--ink);
+  cursor: pointer;
+  transition: transform 0.14s ease, box-shadow 0.14s ease;
+}
+
+.ggb-btn-ghost {
+  background: #f8fafc;
+  color: var(--ink);
+}
+
+.ggb-btn-open {
+  background: var(--lime);
+  color: var(--ink);
+}
+
+.ggb-btn-ghost:hover,
+.ggb-btn-open:hover {
+  transform: translate(-1.5px, -1.5px);
+  box-shadow: 4.5px 4.5px 0 var(--ink);
+}
+
+.ggb-frame-shell {
+  width: 100%;
+  border: 2.5px solid var(--ink);
+  border-radius: 16px;
+  overflow: hidden;
+  background: #ffffff;
+  box-shadow: inset 0 0 0 1px rgba(24,24,37,0.06);
+  margin-bottom: 20px;
+}
+
+.ggb-iframe {
+  display: block;
+  width: 100%;
+  height: 520px;
+  border: 0;
+  background: #ffffff;
+}
+
+.ggb-info-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 18px;
+}
+
+.ggb-explain-box,
+.ggb-guide-box {
+  border-radius: 16px;
+  border: 2px solid var(--ink);
+  padding: 18px 20px;
+}
+
+.ggb-explain-box {
+  background: #f8fafc;
+}
+
+.ggb-guide-box {
+  background: #fffbeb;
+}
+
+.ggb-mini-label {
+  display: inline-block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 3px 9px;
+  border-radius: 7px;
+  border: 1.6px solid var(--ink);
+  background: #dff5ff;
+  color: #0369a1;
+  margin-bottom: 10px;
+}
+
+.ggb-mini-label.guide {
+  background: var(--yellow);
+  color: var(--ink);
+}
+
+.ggb-explain-box p {
+  font-size: 0.95rem;
+  color: var(--ink-soft);
+  line-height: 1.65;
+}
+
+.ggb-explain-box p strong {
+  color: var(--ink);
+}
+
+.ggb-guide-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  font-size: 0.92rem;
+  color: var(--ink-soft);
+}
+
+.ggb-guide-list li {
+  padding-left: 16px;
+  position: relative;
+}
+
+.ggb-guide-list li::before {
+  content: "→";
+  position: absolute;
+  left: 0;
+  color: #0284c7;
+  font-weight: 700;
+}
+
+.ggb-guide-list li strong {
+  color: var(--ink);
+}
+
+.ggb-takeaway {
+  margin-top: 22px;
+  background: #181825;
+  color: #f8fafc;
+  border: 2.5px solid var(--ink);
+  border-radius: 18px;
+  box-shadow: 5px 5px 0 #0ea5e9;
+  padding: 20px 24px;
+  font-size: 0.96rem;
+  line-height: 1.65;
+}
+
+.ggb-takeaway strong {
+  color: var(--lime);
+}
+
+@media (max-width: 1024px) {
+  .ggb-selector-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .ggb-info-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .ggb-selector-grid {
+    grid-template-columns: 1fr;
+  }
+  .ggb-stage-card {
+    padding: 18px 16px;
+  }
+  .ggb-iframe {
+    height: 380px;
+  }
+}
