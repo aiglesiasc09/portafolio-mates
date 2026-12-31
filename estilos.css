@@ -1307,9 +1307,10 @@ body {
 .ggb-iframe {
   display: block;
   width: 100%;
-  height: 520px;
+  height: 620px;
   border: 0;
   background: #ffffff;
+  overflow: hidden;
 }
 
 .ggb-info-grid {
@@ -1421,6 +1422,6 @@ body {
     padding: 18px 16px;
   }
   .ggb-iframe {
-    height: 380px;
+    height: 440px;
   }
 }

@@ -776,7 +776,29 @@
       }
     ];
 
+    var frameShell = document.getElementById('ggbFrameShell');
     var activeIdx = 0;
+    var lastRenderedWidth = 0;
+    var resizeTimer = null;
+
+    function getEmbedDimensions() {
+      var rawW = frameShell ? frameShell.clientWidth : 0;
+      if (!rawW || rawW < 280) {
+        rawW = Math.min(window.innerWidth - 64, 1080);
+      }
+      var w = Math.max(320, Math.floor(rawW));
+      var h = w < 640 ? 440 : 620;
+      return { w: w, h: h };
+    }
+
+    function buildGeogebraUrl(id, w, h) {
+      return (
+        'https://www.geogebra.org/material/iframe/id/' + id +
+        '/width/' + w +
+        '/height/' + h +
+        '/border/ffffff/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/true/rc/false/ld/false/sdz/true/ctl/false'
+      );
+    }
 
     function loadItem(idx, forceReload) {
       var item = items[idx];
@@ -795,7 +817,11 @@
       descEl.innerHTML = item.desc;
       guideEl.innerHTML = item.guide.map(function (g) { return '<li>' + g + '</li>'; }).join('');
 
-      var targetSrc = 'https://www.geogebra.org/material/iframe/id/' + item.id;
+      var dims = getEmbedDimensions();
+      lastRenderedWidth = dims.w;
+      iframe.style.height = dims.h + 'px';
+
+      var targetSrc = buildGeogebraUrl(item.id, dims.w, dims.h);
       if (forceReload) {
         iframe.src = 'about:blank';
         setTimeout(function () {
@@ -819,7 +845,19 @@
       });
     }
 
-    loadItem(0, false);
+    window.addEventListener('resize', function () {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(function () {
+        var dims = getEmbedDimensions();
+        if (Math.abs(dims.w - lastRenderedWidth) > 50) {
+          loadItem(activeIdx, false);
+        }
+      }, 300);
+    });
+
+    requestAnimationFrame(function () {
+      loadItem(0, false);
+    });
   }
 
 })();
