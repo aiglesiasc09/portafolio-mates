@@ -727,10 +727,10 @@
 
     var items = [
       {
-        id: 'xkgjxf6y',
+        id: 'vqbgxsa5',
         pill: 'Construcción 1 de 4 · Geometría 3D y desarrollo plano',
         title: 'Prisma regular de base variable y desarrollo plano en 3D',
-        url: 'https://www.geogebra.org/classic/xkgjxf6y',
+        url: 'https://www.geogebra.org/classic/vqbgxsa5',
         desc: 'Esta construcción tridimensional permite variar el número de lados de la base de un prisma regular y «desmontarlo» en tiempo real para ver su desarrollo plano. Al pasar de la figura 3D a las caras planas desplegadas, el alumnado entiende de forma visual de dónde nacen las fórmulas del área lateral y total (rectángulos laterales más las dos bases) sin memorizarlas mecánicamente. Además, al aumentar el número de lados, la base se aproxima cada vez más a una circunferencia, tendiendo un puente intuitivo hacia el cilindro.',
         guide: [
           '<strong>Cambia el número de lados:</strong> observa cómo varían la base poligonal y la cantidad de caras laterales rectangulares.',
@@ -739,10 +739,10 @@
         ]
       },
       {
-        id: 'mqudwcmc',
+        id: 'r3ctrvdu',
         pill: 'Construcción 2 de 4 · Triángulos y paralelismo',
         title: 'Verificación práctica de la suma de los ángulos de un triángulo (180°)',
-        url: 'https://www.geogebra.org/classic/mqudwcmc',
+        url: 'https://www.geogebra.org/classic/r3ctrvdu',
         desc: 'En lugar de aceptar sin más que «los ángulos de cualquier triángulo suman 180°», esta construcción permite comprobarlo y ver por qué ocurre. Al trazar por el vértice C una recta paralela al lado AB, los ángulos α y β reaparecen junto a γ como <strong>ángulos alternos internos</strong> (ε y δ). Así, los tres ángulos quedan pegados formando un ángulo llano exacto sobre la recta.',
         guide: [
           '<strong>Arrastra los vértices A, B y C:</strong> forma triángulos acutángulos, rectángulos y obtusángulos y comprueba que la suma se mantiene fija en 180°.',
@@ -751,10 +751,10 @@
         ]
       },
       {
-        id: 'mwmcdsk4',
+        id: 'jrtnrce5',
         pill: 'Construcción 3 de 4 · Áreas y geometría',
         title: 'Demostración práctica del Teorema de Pitágoras mediante áreas',
-        url: 'https://www.geogebra.org/classic/mwmcdsk4',
+        url: 'https://www.geogebra.org/classic/jrtnrce5',
         desc: 'Esta actividad conecta el teorema de Pitágoras con su significado geométrico original: más allá de una fórmula algebraica, expresa una <strong>igualdad entre áreas</strong>. Sobre cada lado del triángulo rectángulo (con α = 90° fijo en A) se levanta un cuadrado y se muestra su superficie en directo, comprobando que la suma de las áreas de los catetos siempre coincide con el área del cuadrado sobre la hipotenusa.',
         guide: [
           '<strong>Deforma el triángulo:</strong> mueve los vértices B y C para crear triángulos muy alargados o casi isósceles y revisa el cálculo automático de las áreas.',
@@ -763,15 +763,15 @@
         ]
       },
       {
-        id: 'gup9v6hq',
-        pill: 'Construcción 4 de 4 · Perpendicularidad y 2.º Teorema de Tales',
-        title: 'Dos formas de construir un triángulo rectángulo (y Segundo Teorema de Tales)',
-        url: 'https://www.geogebra.org/classic/gup9v6hq',
-        desc: 'En geometría dinámica no basta con colocar puntos «a ojo»: un triángulo rectángulo bien construido debe conservar sus 90° aunque movamos sus vértices. Aquí comparamos dos métodos robustos: la <strong>Forma 1</strong> usa rectas perpendiculares en A, mientras que la <strong>Forma 2</strong> aplica el <strong>Segundo Teorema de Tales</strong>, que asegura que todo triángulo inscrito en una semicircunferencia usando su diámetro como lado es siempre rectángulo.',
+        id: 'bcntamjc',
+        pill: 'Construcción 4 de 4 · Geometría constructiva',
+        title: 'Formas de construir geométricamente triángulos rectángulos',
+        url: 'https://www.geogebra.org/classic/bcntamjc',
+        desc: 'En geometría dinámica no basta con colocar puntos «a ojo» para que un ángulo parezca recto: un triángulo rectángulo bien construido debe conservar sus 90° aunque movamos sus vértices. Aquí comparamos dos métodos geométricos para lograrlo: la <strong>Forma 1</strong> utiliza rectas perpendiculares en el vértice A, mientras que la <strong>Forma 2</strong> construye el triángulo sobre una semicircunferencia tomando su diámetro como hipotenusa, garantizando el ángulo recto en cualquier punto del arco.',
         guide: [
-          '<strong>Prueba del arrastre:</strong> mueve los vértices azules en ambas figuras y comprueba que tanto α como β permanecen invariantes en 90°.',
-          '<strong>Recorre la semicircunferencia:</strong> desliza el punto F de un extremo al otro del arco y observa cómo cambian los catetos mientras la hipotenusa DE se mantiene fija.',
-          '<strong>Distingue ambos teoremas:</strong> recuerda diferenciar el Primer Teorema de Tales (semejanza y paralelas) de este Segundo Teorema de Tales (arco capaz de 90°).'
+          '<strong>Prueba del arrastre:</strong> mueve los vértices azules en ambas figuras y comprueba que tanto α como β permanecen siempre fijos en 90°.',
+          '<strong>Compara los dos métodos:</strong> en el primero fijas la perpendicularidad de los catetos; en el segundo fijas la hipotenusa DE y el vértice F se mueve libremente por la semicircunferencia.',
+          '<strong>Aplicación práctica:</strong> reflexiona sobre en qué tipo de problemas geométricos conviene construir el triángulo a partir de los catetos frente a hacerlo a partir de la hipotenusa.'
         ]
       }
     ];
