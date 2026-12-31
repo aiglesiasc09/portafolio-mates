@@ -36,20 +36,137 @@
         </p>
       </div>
 
-      <!-- Esquema visual del "camino sobre el vacío" -->
-      <div class="prob-bridge-visual" aria-label="Esquema: de las hipótesis iniciales al resultado obtenido">
-        <div class="bridge-node node-start">
-          <span>Punto de partida</span>
-          <strong>Hipótesis iniciales</strong>
+      <!-- Esquema visual no lineal: construir caminos en el plano -->
+      <div class="prob-plane-card" aria-label="Diagrama no lineal de la construcción de caminos sobre el plano">
+        <div class="prob-plane-head">
+          <span class="plane-chip">El plano de la exploración matemática</span>
+          <span class="plane-sub">No es un camino recto ni sale a la primera</span>
         </div>
-        <div class="bridge-span">
-          <span class="bridge-pill">Herramientas matemáticas + Relación lógica</span>
-          <div class="bridge-line" aria-hidden="true"></div>
-          <small>Acomodación del problema</small>
+
+        <div class="prob-plane-svg-wrap">
+          <svg viewBox="0 0 860 364" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dos puntos en el plano: nosotros con las hipótesis iniciales y el resultado aún desconocido, con intentos curvos sin salida y caminos auxiliares que se conectan hasta llegar a la solución">
+            <defs>
+              <pattern id="planeDots" width="22" height="22" patternUnits="userSpaceOnUse">
+                <circle cx="2" cy="2" r="1.25" fill="#94A3B8" fill-opacity="0.42" />
+              </pattern>
+              <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto-start-reverse">
+                <path d="M 1 1.5 L 9.2 5 L 1 8.5 z" fill="#059669" />
+              </marker>
+              <marker id="arrowIndigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.8" markerHeight="5.8" orient="auto-start-reverse">
+                <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#4F46E5" />
+              </marker>
+              <marker id="arrowPink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.8" markerHeight="5.8" orient="auto-start-reverse">
+                <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#DB2777" />
+              </marker>
+            </defs>
+
+            <!-- Fondo del plano matemático -->
+            <rect x="8" y="8" width="844" height="348" rx="18" fill="#FDFDF9" stroke="#181825" stroke-width="2.4" />
+            <rect x="10" y="10" width="840" height="344" rx="16" fill="url(#planeDots)" />
+
+            <!-- Sutiles ejes de referencia del plano -->
+            <line x1="28" y1="334" x2="832" y2="334" stroke="#CBD5E1" stroke-width="1.3" stroke-dasharray="5 5" />
+            <line x1="34" y1="24" x2="34" y2="344" stroke="#CBD5E1" stroke-width="1.3" stroke-dasharray="5 5" />
+            <text x="816" y="326" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">ℝ²</text>
+
+            <!-- ========== CAMINOS CURVOS SIN SALIDA (INTENTOS NO FRUCTÍFEROS) ========== -->
+            <!-- Intento fallido 1: sale hacia arriba desde Nosotros y no llega a nada -->
+            <path d="M 118 158 C 132 96, 180 54, 242 48 C 270 45, 290 56, 304 42" stroke="#EF4444" stroke-opacity="0.78" stroke-width="2.6" stroke-dasharray="7 6" stroke-linecap="round" />
+            <g transform="translate(304, 42)">
+              <circle cx="0" cy="0" r="10.5" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.8" />
+              <path d="M -3.5 -3.5 L 3.5 3.5 M 3.5 -3.5 L -3.5 3.5" stroke="#DC2626" stroke-width="2.2" stroke-linecap="round" />
+            </g>
+            <rect x="322" y="29" width="136" height="25" rx="8" fill="#FFF1F2" stroke="#FCA5A5" stroke-width="1.5" />
+            <text x="390" y="45.5" text-anchor="middle" fill="#B91C1C" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">Intento sin salida</text>
+
+            <!-- Intento fallido 2: desvío desde P1 hacia arriba a la derecha -->
+            <path d="M 354 103 C 412 72, 476 68, 526 84 C 546 90, 560 76, 574 68" stroke="#EF4444" stroke-opacity="0.72" stroke-width="2.5" stroke-dasharray="6 6" stroke-linecap="round" />
+            <g transform="translate(574, 68)">
+              <circle cx="0" cy="0" r="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.8" />
+              <path d="M -3.2 -3.2 L 3.2 3.2 M 3.2 -3.2 L -3.2 3.2" stroke="#DC2626" stroke-width="2" stroke-linecap="round" />
+            </g>
+            <rect x="592" y="55" width="144" height="25" rx="8" fill="#FFF1F2" stroke="#FCA5A5" stroke-width="1.5" />
+            <text x="664" y="71.5" text-anchor="middle" fill="#B91C1C" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">Callejón sin salida</text>
+
+            <!-- Intento fallido 3: sale por abajo hacia la derecha sin tocar la etiqueta de Nosotros -->
+            <path d="M 134 186 C 198 206, 224 264, 294 282 C 330 291, 354 284, 376 296" stroke="#94A3B8" stroke-width="2.6" stroke-dasharray="7 6" stroke-linecap="round" />
+            <g transform="translate(376, 296)">
+              <circle cx="0" cy="0" r="10.5" fill="#F1F5F9" stroke="#64748B" stroke-width="1.8" />
+              <path d="M -3.5 -3.5 L 3.5 3.5 M 3.5 -3.5 L -3.5 3.5" stroke="#64748B" stroke-width="2.2" stroke-linecap="round" />
+            </g>
+            <rect x="202" y="297" width="138" height="24" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
+            <text x="271" y="313" text-anchor="middle" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">Camino descartado</text>
+
+            <!-- Intento fallido 4: desvío desde P2 hacia abajo a la derecha que no conecta -->
+            <path d="M 374 246 C 434 292, 520 300, 588 282" stroke="#94A3B8" stroke-width="2.4" stroke-dasharray="6 6" stroke-linecap="round" />
+            <g transform="translate(588, 282)">
+              <circle cx="0" cy="0" r="9.5" fill="#F1F5F9" stroke="#64748B" stroke-width="1.7" />
+              <path d="M -3 -3 L 3 3 M 3 -3 L -3 3" stroke="#64748B" stroke-width="2" stroke-linecap="round" />
+            </g>
+
+            <!-- ========== CAMINOS QUE SE RELACIONAN Y CONSTRUYEN LA SOLUCIÓN ========== -->
+            <!-- Rama superior: de Nosotros al Problema auxiliar 1 -->
+            <path d="M 134 168 C 192 146, 236 108, 322 108" stroke="#4F46E5" stroke-width="3.6" stroke-linecap="round" marker-end="url(#arrowIndigo)" />
+
+            <!-- Rama inferior: de Nosotros al Problema auxiliar 2 -->
+            <path d="M 134 182 C 194 202, 246 238, 338 238" stroke="#DB2777" stroke-width="3.6" stroke-linecap="round" marker-end="url(#arrowPink)" />
+
+            <!-- Convergencia de ambos caminos en la relación clave -->
+            <path d="M 358 108 C 436 112, 478 144, 535 168" stroke="#4F46E5" stroke-width="3.6" stroke-linecap="round" />
+            <path d="M 374 238 C 442 232, 480 206, 535 184" stroke="#DB2777" stroke-width="3.6" stroke-linecap="round" />
+
+            <!-- Camino final: desde la conexión hacia el Resultado (aún desconocido) -->
+            <path d="M 558 176 C 618 184, 654 148, 725 168" stroke="#059669" stroke-width="4.4" stroke-linecap="round" marker-end="url(#arrowGreen)" />
+
+            <!-- Etiqueta sobre el tramo final -->
+            <rect x="596" y="118" width="118" height="25" rx="8" fill="#ECFDF5" stroke="#059669" stroke-width="1.6" />
+            <text x="655" y="134.5" text-anchor="middle" fill="#065F46" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">Camino solución</text>
+
+            <!-- ========== NODOS EN EL PLANO ========== -->
+            <!-- NODO INTERMEDIO 1 (Superior): Problema más sencillo -->
+            <circle cx="342" cy="108" r="15" fill="#FFD23F" stroke="#181825" stroke-width="2.5" />
+            <text x="342" y="112" text-anchor="middle" fill="#181825" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700">P₁</text>
+            <rect x="260" y="130" width="164" height="35" rx="9" fill="#FFFBEB" stroke="#181825" stroke-width="1.8" />
+            <text x="342" y="145" text-anchor="middle" fill="#181825" font-family="Space Grotesk, sans-serif" font-size="11.5" font-weight="700">Problema más sencillo</text>
+            <text x="342" y="158.5" text-anchor="middle" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="9.5">Resultado parcial 1</text>
+
+            <!-- NODO INTERMEDIO 2 (Inferior): Problema relacionado -->
+            <circle cx="358" cy="238" r="15" fill="#FBCFE8" stroke="#181825" stroke-width="2.5" />
+            <text x="358" y="242" text-anchor="middle" fill="#181825" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700">P₂</text>
+            <rect x="273" y="179" width="170" height="35" rx="9" fill="#FDF2F8" stroke="#181825" stroke-width="1.8" />
+            <text x="358" y="194" text-anchor="middle" fill="#181825" font-family="Space Grotesk, sans-serif" font-size="11.5" font-weight="700">Problema relacionado</text>
+            <text x="358" y="207.5" text-anchor="middle" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="9.5">Resultado parcial 2</text>
+
+            <!-- NODO DE CONEXIÓN / RELACIÓN ENTRE CAMINOS -->
+            <circle cx="546" cy="176" r="20" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2.2" stroke-dasharray="4 3" />
+            <circle cx="546" cy="176" r="12" fill="#C4F554" stroke="#181825" stroke-width="2.4" />
+            <text x="546" y="180.5" text-anchor="middle" fill="#181825" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">+</text>
+            <rect x="478" y="212" width="136" height="35" rx="9" fill="#FFFFFF" stroke="#181825" stroke-width="1.8" />
+            <text x="546" y="227" text-anchor="middle" fill="#181825" font-family="Space Grotesk, sans-serif" font-size="11.5" font-weight="700">Relación clave</text>
+            <text x="546" y="240.5" text-anchor="middle" fill="#4F46E5" font-family="JetBrains Mono, monospace" font-size="9.5">Al unir P₁ y P₂</text>
+
+            <!-- PUNTO A: NOSOTROS / HIPÓTESIS INICIALES -->
+            <circle cx="116" cy="175" r="27" fill="#38BDF8" fill-opacity="0.22" />
+            <circle cx="116" cy="175" r="18" fill="#38BDF8" stroke="#181825" stroke-width="2.8" />
+            <circle cx="116" cy="175" r="5" fill="#181825" />
+            <rect x="26" y="212" width="150" height="44" rx="11" fill="#DFF5FF" stroke="#181825" stroke-width="2.2" />
+            <text x="101" y="230" text-anchor="middle" fill="#181825" font-family="Space Grotesk, sans-serif" font-size="12.5" font-weight="700">Nosotros</text>
+            <text x="101" y="246" text-anchor="middle" fill="#0369A1" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">Hipótesis iniciales</text>
+
+            <!-- PUNTO B: RESULTADO (AÚN DESCONOCIDO) -->
+            <circle cx="758" cy="172" r="32" fill="#C4F554" fill-opacity="0.28" stroke="#059669" stroke-width="2" stroke-dasharray="5 4" />
+            <circle cx="758" cy="172" r="20" fill="#C4F554" stroke="#181825" stroke-width="2.8" />
+            <text x="758" y="179" text-anchor="middle" fill="#181825" font-family="Space Grotesk, sans-serif" font-size="20" font-weight="700">?</text>
+            <rect x="668" y="214" width="174" height="44" rx="11" fill="#ECFDF5" stroke="#181825" stroke-width="2.2" />
+            <text x="755" y="232" text-anchor="middle" fill="#181825" font-family="Space Grotesk, sans-serif" font-size="12.5" font-weight="700">Resultado</text>
+            <text x="755" y="248" text-anchor="middle" fill="#059669" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">(aún desconocido)</text>
+          </svg>
         </div>
-        <div class="bridge-node node-end">
-          <span>Meta</span>
-          <strong>Resultado obtenido</strong>
+
+        <div class="prob-plane-legend">
+          <span><i class="pl-dot pl-dead"></i><strong>Caminos sin salida:</strong> intentos y conjeturas que no fructifican, pero nos dan información.</span>
+          <span><i class="pl-dot pl-aux"></i><strong>Nodos P₁ y P₂:</strong> problemas relacionados o más sencillos que sí sabemos resolver.</span>
+          <span><i class="pl-dot pl-win"></i><strong>Conexión final:</strong> al relacionar varios caminos parciales construimos la solución hasta el resultado.</span>
         </div>
       </div>
     </article>

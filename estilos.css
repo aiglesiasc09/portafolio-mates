@@ -1921,3 +1921,90 @@ body {
     padding: 20px 16px;
   }
 }
+
+
+/* --- Nuevo diagrama no lineal en el plano (Diapositiva 1 · Sección 05) --- */
+.prob-plane-card {
+  margin-top: 26px;
+  padding: 18px 20px;
+  background: #fafafa;
+  border: 2.2px solid var(--ink);
+  border-radius: 18px;
+  box-shadow: 4px 4px 0 var(--ink);
+}
+
+.prob-plane-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.plane-chip {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1.8px solid var(--ink);
+  background: #fef08a;
+  color: var(--ink);
+}
+
+.plane-sub {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--ink-soft);
+}
+
+.prob-plane-svg-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.prob-plane-svg-wrap svg {
+  display: block;
+  width: 100%;
+  min-width: 600px;
+  height: auto;
+}
+
+.prob-plane-legend {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1.8px dashed rgba(24,24,37,0.16);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  font-size: 0.83rem;
+  color: var(--ink-soft);
+  line-height: 1.45;
+}
+
+.prob-plane-legend strong {
+  color: var(--ink);
+}
+
+.pl-dot {
+  display: inline-block;
+  width: 11px;
+  height: 11px;
+  border-radius: 3px;
+  border: 1.6px solid var(--ink);
+  margin-right: 6px;
+  vertical-align: -1px;
+}
+
+.pl-dead { background: #fee2e2; }
+.pl-aux { background: #ffd23f; }
+.pl-win { background: #c4f554; }
+
+@media (max-width: 820px) {
+  .prob-plane-legend {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+}
