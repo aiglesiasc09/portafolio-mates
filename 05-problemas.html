@@ -497,3 +497,646 @@
     </div>
   </div>
 </section>
+<!-- ================= 05 · DIAPOSITIVA 5: PROBLEMA 1 · EL PROBLEMA DEL CARACOL ================= -->
+<section id="problema-caracol" class="content-section tex-grid prob-slide-5" data-section-name="05 · Problema 1: El caracol" data-section-color="#f59e0b" data-nav-id="problemas">
+  <div class="section-inner">
+    <div class="section-head">
+      <span class="section-kicker prob-kicker">05 · Práctica 2.º ESO · Problema 1</span>
+      <h2 class="section-title">El problema del caracol</h2>
+      <p class="section-lead">
+        Nuestro primer ejemplo práctico para poner en marcha la teoría de la acomodación: un
+        enunciado elemental de 2.º de ESO donde el planteamiento intuitivo falla y cambiar de
+        representación lo resuelve de golpe.
+      </p>
+    </div>
+
+    <!-- Ficha del enunciado -->
+    <div class="prob-statement-card">
+      <div class="prob-meta-bar">
+        <span class="prob-meta-pill pm-level">Nivel: 2.º de ESO</span>
+        <span class="prob-meta-pill pm-tools">Herramientas: aritmética · gráficas cartesianas · modelización por ciclos</span>
+      </div>
+      <blockquote class="prob-enunciado">
+        Un caracol quiere subir un muro de <strong>10 m</strong> de altura. Empieza desde el suelo
+        por la mañana: durante el día consigue trepar <strong>3 m</strong>, pero al llegar la noche
+        se duerme y resbala <strong>2 m</strong>. ¿Cuántos días tarda en llegar arriba del todo?
+      </blockquote>
+    </div>
+
+    <!-- Etapas 1 y 2 en cuadrícula -->
+    <div class="prob-steps-grid">
+      <article class="prob-step-card ps-understand">
+        <div class="ps-head">
+          <span class="ps-num">01</span>
+          <div>
+            <span class="ps-pcm-tag">Preparación · Entender el problema</span>
+            <h3>Acomodación inicial</h3>
+          </div>
+        </div>
+        <p>
+          Antes de hacer ninguna cuenta, separamos los elementos clave del enunciado:
+        </p>
+        <ul class="ps-list">
+          <li><strong>Datos:</strong> muro de 10 m; movimiento en dos tramos por jornada (+3 m de día y −2 m de noche); empieza por la mañana en 0 m.</li>
+          <li><strong>Incógnita:</strong> en qué día alcanza por primera vez la cima (10 m).</li>
+          <li><strong>Condición oculta:</strong> en cuanto toca los 10 m ya está subido encima del muro; a partir de ese momento <strong>no vuelve a resbalar</strong>.</li>
+        </ul>
+      </article>
+
+      <article class="prob-step-card ps-fail">
+        <div class="ps-head">
+          <span class="ps-num">02</span>
+          <div>
+            <span class="ps-pcm-tag">Ejecutar el plan · Camino sin salida</span>
+            <h3>Por qué falla el planteamiento intuitivo</h3>
+          </div>
+        </div>
+        <p>
+          La reacción casi automática es juntar día y noche: <em>«si sube 3 m y baja 2 m, avanza +1 m
+          neto al día; para 10 m tardará 10 ÷ 1 = 10 días»</em>.
+        </p>
+        <p>
+          Al revisar ese paso intuitivo con rigor (como pide Pólya) descubrimos <strong>dos errores
+          de planteamiento</strong>: trabajar con días completos en lugar de ciclos reales
+          <em>día/noche</em> y olvidar que, una vez arriba, el caracol ya no resbala esa noche.
+          Toca abandonar este camino y replantear.
+        </p>
+      </article>
+    </div>
+
+    <!-- Etapa 3: Nuevo plan y ejecución gráfica -->
+    <article class="prob-graph-stage">
+      <div class="ps-head" style="margin-bottom: 14px;">
+        <span class="ps-num ps-num-green">03</span>
+        <div>
+          <span class="ps-pcm-tag">Nuevo plan y ejecución · Transformar la información</span>
+          <h3>Cambiar de representación: gráfica con pasos de medio día</h3>
+        </div>
+      </div>
+
+      <p class="prob-stage-intro">
+        En lugar de resumir cada jornada en un único número, construimos una <strong>gráfica
+        cartesiana</strong> cuyo eje de abscisas avanza en intervalos de <strong>medio día</strong>
+        (Día 1, Noche 1, Día 2, Noche 2…) y cuyo eje vertical marca la altura. Así vemos
+        exactamente cuándo la trayectoria corta la recta horizontal de los <strong>10 m</strong>.
+      </p>
+
+      <div class="prob-svg-frame">
+        <svg viewBox="0 0 860 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Gráfica del problema del caracol por medios días llegando a 10 metros en el día 8">
+            <rect x="6" y="6" width="848" height="348" rx="16" fill="#FFFFFF" stroke="#181825" stroke-width="2.4"/>
+            <line x1="76" y1="300" x2="818" y2="300" stroke="#E2E8F0" stroke-width="1.2"/><text x="64" y="304" text-anchor="end" fill="#45475A" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">0 m</text><line x1="76" y1="252" x2="818" y2="252" stroke="#E2E8F0" stroke-width="1.2"/><text x="64" y="256" text-anchor="end" fill="#45475A" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">2 m</text><line x1="76" y1="204" x2="818" y2="204" stroke="#E2E8F0" stroke-width="1.2"/><text x="64" y="208" text-anchor="end" fill="#45475A" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">4 m</text><line x1="76" y1="156" x2="818" y2="156" stroke="#E2E8F0" stroke-width="1.2"/><text x="64" y="160" text-anchor="end" fill="#45475A" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">6 m</text><line x1="76" y1="108" x2="818" y2="108" stroke="#E2E8F0" stroke-width="1.2"/><text x="64" y="112" text-anchor="end" fill="#45475A" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">8 m</text><line x1="76" y1="60" x2="818" y2="60" stroke="#E2E8F0" stroke-width="1.2"/><text x="64" y="64" text-anchor="end" fill="#45475A" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">10 m</text><line x1="76" y1="36" x2="76" y2="300" stroke="#F1F5F9" stroke-width="1"/><text x="76" y="319" text-anchor="middle" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">0</text><line x1="124" y1="36" x2="124" y2="300" stroke="#F1F5F9" stroke-width="1"/><text x="124" y="319" text-anchor="middle" fill="#065F46" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">D1</text><line x1="172" y1="36" x2="172" y2="300" stroke="#F1F5F9" stroke-width="1"/><text x="172" y="319" text-anchor="middle" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">N1</text><line x1="220" y1="36" x2="220" y2="300" stroke="#F1F5F9" stroke-width="1"/><text x="220" y="319" text-anchor="middle" fill="#065F46" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">D2</text><line x1="268" y1="36" x2="268" y2="300" stroke="#F1F5F9" stroke-width="1"/><text x="268" y="319" text-anchor="middle" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">N2</text><line x1="316" y1="36" x2="316" y2="300" stroke="#F1F5F9" stroke-width="1"/><text x="316" y="319" text-anchor="middle" fill="#065F46" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">D3</text><line x1="364" y1="36" x2="364" y2="300" stroke="#F1F5F9" stroke-width="1"/><text x="364" y="319" text-anchor="middle" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">N3</text><line x1="412" y1="36" x2="412" y2="300" stroke="#F1F5F9" stroke-width="1"/><text x="412" y="319" text-anchor="middle" fill="#065F46" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">D4</text><line x1="460" y1="36" x2="460" y2="300" stroke="#F1F5F9" stroke-width="1"/><text x="460" y="319" text-anchor="middle" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">N4</text><line x1="508" y1="36" x2="508" y2="300" stroke="#F1F5F9" stroke-width="1"/><text x="508" y="319" text-anchor="middle" fill="#065F46" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">D5</text><line x1="556" y1="36" x2="556" y2="300" stroke="#F1F5F9" stroke-width="1"/><text x="556" y="319" text-anchor="middle" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">N5</text><line x1="604" y1="36" x2="604" y2="300" stroke="#F1F5F9" stroke-width="1"/><text x="604" y="319" text-anchor="middle" fill="#065F46" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">D6</text><line x1="652" y1="36" x2="652" y2="300" stroke="#F1F5F9" stroke-width="1"/><text x="652" y="319" text-anchor="middle" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">N6</text><line x1="700" y1="36" x2="700" y2="300" stroke="#F1F5F9" stroke-width="1"/><text x="700" y="319" text-anchor="middle" fill="#065F46" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">D7</text><line x1="748" y1="36" x2="748" y2="300" stroke="#F1F5F9" stroke-width="1"/><text x="748" y="319" text-anchor="middle" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">N7</text><line x1="796" y1="36" x2="796" y2="300" stroke="#F1F5F9" stroke-width="1"/><text x="796" y="319" text-anchor="middle" fill="#181825" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">D8</text>
+            <!-- Línea de la cima del muro (10 m) -->
+            <line x1="76" y1="60" x2="818" y2="60" stroke="#F59E0B" stroke-width="2.8" stroke-dasharray="8 5"/>
+            <rect x="84" y="32" width="154" height="22" rx="7" fill="#FEF08A" stroke="#181825" stroke-width="1.6"/>
+            <text x="161" y="47" text-anchor="middle" fill="#181825" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">Cima del muro: 10 m</text>
+
+            <!-- Recta del planteamiento ingenuo (+1 m/día) con etiqueta en zona libre inferior -->
+            <line x1="76" y1="300" x2="796" y2="120.0" stroke="#94A3B8" stroke-width="2.1" stroke-dasharray="4 5"/>
+            <line x1="654" y1="244" x2="626" y2="173" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="3 3"/>
+            <rect x="520" y="244" width="276" height="28" rx="8" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.6"/>
+            <text x="658" y="262" text-anchor="middle" fill="#475569" font-family="JetBrains Mono, monospace" font-size="10.2" font-weight="700">Planteamiento ingenuo (+1 m/día → día 10)</text>
+
+            <!-- Ejes principales -->
+            <line x1="76" y1="28" x2="76" y2="300" stroke="#181825" stroke-width="2.4"/>
+            <line x1="76" y1="300" x2="822" y2="300" stroke="#181825" stroke-width="2.4"/>
+            <text x="436.0" y="342" text-anchor="middle" fill="#45475A" font-family="Space Grotesk, sans-serif" font-size="11.5" font-weight="700">Tiempo en ciclos de medio día (D = Día +3 m · N = Noche −2 m)</text>
+
+            <!-- Trayectoria en dientes de sierra -->
+            <line x1="76" y1="300" x2="124" y2="228" stroke="#059669" stroke-width="3.4" stroke-linecap="round"/><line x1="124" y1="228" x2="172" y2="276" stroke="#EF4444" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="6 4"/><line x1="172" y1="276" x2="220" y2="204" stroke="#059669" stroke-width="3.4" stroke-linecap="round"/><line x1="220" y1="204" x2="268" y2="252" stroke="#EF4444" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="6 4"/><line x1="268" y1="252" x2="316" y2="180" stroke="#059669" stroke-width="3.4" stroke-linecap="round"/><line x1="316" y1="180" x2="364" y2="228" stroke="#EF4444" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="6 4"/><line x1="364" y1="228" x2="412" y2="156" stroke="#059669" stroke-width="3.4" stroke-linecap="round"/><line x1="412" y1="156" x2="460" y2="204" stroke="#EF4444" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="6 4"/><line x1="460" y1="204" x2="508" y2="132" stroke="#059669" stroke-width="3.4" stroke-linecap="round"/><line x1="508" y1="132" x2="556" y2="180" stroke="#EF4444" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="6 4"/><line x1="556" y1="180" x2="604" y2="108" stroke="#059669" stroke-width="3.4" stroke-linecap="round"/><line x1="604" y1="108" x2="652" y2="156" stroke="#EF4444" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="6 4"/><line x1="652" y1="156" x2="700" y2="84" stroke="#059669" stroke-width="3.4" stroke-linecap="round"/><line x1="700" y1="84" x2="748" y2="132" stroke="#EF4444" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="6 4"/><line x1="748" y1="132" x2="796" y2="60" stroke="#059669" stroke-width="3.4" stroke-linecap="round"/>
+            <circle cx="76" cy="300" r="4.3" fill="#38BDF8" stroke="#181825" stroke-width="2"/><circle cx="124" cy="228" r="4.3" fill="#10B981" stroke="#181825" stroke-width="2"/><text x="124" y="218" text-anchor="middle" fill="#065F46" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">3m</text><circle cx="172" cy="276" r="4.3" fill="#FCA5A5" stroke="#181825" stroke-width="2"/><text x="172" y="292" text-anchor="middle" fill="#B91C1C" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">1m</text><circle cx="220" cy="204" r="4.3" fill="#10B981" stroke="#181825" stroke-width="2"/><text x="220" y="194" text-anchor="middle" fill="#065F46" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">4m</text><circle cx="268" cy="252" r="4.3" fill="#FCA5A5" stroke="#181825" stroke-width="2"/><text x="268" y="268" text-anchor="middle" fill="#B91C1C" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">2m</text><circle cx="316" cy="180" r="4.3" fill="#10B981" stroke="#181825" stroke-width="2"/><text x="316" y="170" text-anchor="middle" fill="#065F46" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">5m</text><circle cx="364" cy="228" r="4.3" fill="#FCA5A5" stroke="#181825" stroke-width="2"/><text x="364" y="244" text-anchor="middle" fill="#B91C1C" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">3m</text><circle cx="412" cy="156" r="4.3" fill="#10B981" stroke="#181825" stroke-width="2"/><text x="412" y="146" text-anchor="middle" fill="#065F46" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">6m</text><circle cx="460" cy="204" r="4.3" fill="#FCA5A5" stroke="#181825" stroke-width="2"/><text x="460" y="220" text-anchor="middle" fill="#B91C1C" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">4m</text><circle cx="508" cy="132" r="4.3" fill="#10B981" stroke="#181825" stroke-width="2"/><text x="508" y="122" text-anchor="middle" fill="#065F46" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">7m</text><circle cx="556" cy="180" r="4.3" fill="#FCA5A5" stroke="#181825" stroke-width="2"/><text x="556" y="196" text-anchor="middle" fill="#B91C1C" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">5m</text><circle cx="604" cy="108" r="4.3" fill="#10B981" stroke="#181825" stroke-width="2"/><text x="604" y="98" text-anchor="middle" fill="#065F46" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">8m</text><circle cx="652" cy="156" r="4.3" fill="#FCA5A5" stroke="#181825" stroke-width="2"/><text x="652" y="172" text-anchor="middle" fill="#B91C1C" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">6m</text><circle cx="700" cy="84" r="4.3" fill="#10B981" stroke="#181825" stroke-width="2"/><text x="700" y="74" text-anchor="middle" fill="#065F46" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">9m</text><circle cx="748" cy="132" r="4.3" fill="#FCA5A5" stroke="#181825" stroke-width="2"/><text x="748" y="148" text-anchor="middle" fill="#B91C1C" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">7m</text><circle cx="796" cy="60" r="6.5" fill="#C4F554" stroke="#181825" stroke-width="2"/>
+
+            <!-- Etiqueta de llegada en el Día 8 -->
+            <circle cx="796" cy="60" r="14" fill="#C4F554" fill-opacity="0.38" stroke="#059669" stroke-width="2" stroke-dasharray="3 3"/>
+            <rect x="572" y="16" width="206" height="32" rx="9" fill="#ECFDF5" stroke="#059669" stroke-width="2"/>
+            <text x="675" y="36" text-anchor="middle" fill="#065F46" font-family="Space Grotesk, sans-serif" font-size="11.5" font-weight="700">¡Día 8: llega a 10 m y no resbala!</text>
+            <line x1="778" y1="36" x2="787" y2="51" stroke="#059669" stroke-width="2"/>
+          </svg>
+      </div>
+
+      <!-- Tabla compacta de ciclos -->
+      <div class="cycle-table-wrap">
+        <table class="cycle-table">
+          <thead>
+            <tr>
+              <th>Jornada</th>
+              <th>Día 1</th>
+              <th>Día 2</th>
+              <th>Día 3</th>
+              <th>Día 4</th>
+              <th>Día 5</th>
+              <th>Día 6</th>
+              <th>Día 7</th>
+              <th class="ct-win">Día 8</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th>Al acabar el día (+3 m)</th>
+              <td>3 m</td>
+              <td>4 m</td>
+              <td>5 m</td>
+              <td>6 m</td>
+              <td>7 m</td>
+              <td>8 m</td>
+              <td>9 m</td>
+              <td class="ct-win"><strong>10 m ✓</strong></td>
+            </tr>
+            <tr>
+              <th>Al acabar la noche (−2 m)</th>
+              <td>1 m</td>
+              <td>2 m</td>
+              <td>3 m</td>
+              <td>4 m</td>
+              <td>5 m</td>
+              <td>6 m</td>
+              <td>7 m</td>
+              <td class="ct-done">Ya está arriba</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="prob-verdict-bar">
+        <strong>Solución:</strong> al acabar la noche 7 está en 7 m y, durante el día 8, sube 3 m y
+        alcanza los <strong>10 m antes de que llegue la noche</strong>. Tarda <strong>8 días</strong> (y no 10).
+      </div>
+    </article>
+
+    <!-- Etapa 4: Visión retrospectiva -->
+    <div class="prob-retro-box">
+      <span class="retro-pill">04 · Visión retrospectiva · Verificación y continuación</span>
+      <div class="retro-grid">
+        <div>
+          <h4>Comprobar y buscar otro método</h4>
+          <p>
+            En los 7 primeros días nunca alcanza los 10 m (el día 7 se queda en 9 m y aún resbala).
+            ¿Y si el muro midiera 50 m? Reservamos el último tirón diurno de 3 m: hasta llegar a
+            <code>50 − 3 = 47 m</code> necesita 47 ciclos completos de +1 m, más el último día para
+            coronar la cima: <strong>48 días</strong>.
+          </p>
+        </div>
+        <div>
+          <h4>Puente hacia el siguiente reto</h4>
+          <p>
+            En este problema el avance por ciclo era constante y el caracol siempre acababa
+            llegando. Pero… <strong>¿qué ocurriría si el caracol se cansara cada día y avanzara
+            cada vez menos?</strong> Con esa pregunta abrimos la puerta a las series infinitas en
+            las dos diapositivas siguientes.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 05 · DIAPOSITIVA 6: RETO DE EXTENSIÓN · CASO 1 (1/2^n vs 1/n) ================= -->
+<section id="problema-caracol-infinito-1" class="content-section tex-dots prob-slide-6" data-section-name="05 · Reto 1: Caracol infinito" data-section-color="#0284c7" data-nav-id="problemas">
+  <div class="section-inner">
+    <div class="section-head">
+      <span class="section-kicker prob-kicker-sky">05 · Extensión avanzada 2.º ESO · Caso 1</span>
+      <h2 class="section-title">El caracol cansado: cuando ir cada vez más despacio engaña</h2>
+      <p class="section-lead">
+        ¿Es posible crear un bucle infinito en el que el caracol parezca acercarse siempre a la
+        cima sin llegar nunca? ¿Y qué pasa si frena más despacio? Un reto para descubrir
+        <strong>series infinitas y convergencia</strong> conectando aritmética, geometría y análisis.
+      </p>
+    </div>
+
+    <!-- 1. PLANTEAMIENTO DEL RETO DIDÁCTICO (MIRADA DEL PROFESOR) -->
+    <article class="teacher-brief-card">
+      <div class="tb-head">
+        <span class="tb-badge">Planteamiento didáctico · Qué queremos enseñar</span>
+        <h3>Llevar el infinito al aula de 2.º de ESO sin salir de sus herramientas</h3>
+      </div>
+      <div class="tb-grid">
+        <p>
+          Si en el Problema 1 el avance del caracol era constante, la única forma de que nunca
+          llegara sería subir y bajar exactamente lo mismo (quedarse atrapado en el sitio). Para
+          construir un verdadero <strong>bucle infinito no trivial</strong>, planteamos que el
+          caracol se cansa y cada día recorre una fracción menor.
+        </p>
+        <p>
+          El objetivo docente es doble: aprovechar herramientas de 2.º de ESO (<strong>fracciones,
+          potencias de 2, áreas de rectángulos y gráficas</strong>) para conectar distintas ramas
+          de las matemáticas y provocar un conflicto cognitivo clave en análisis: <strong>que los
+          avances diarios tiendan a cero no garantiza que la suma infinita se quede quieta</strong>.
+        </p>
+      </div>
+    </article>
+
+    <!-- Enunciado comparativo de los dos caracoles -->
+    <div class="dual-snail-prompts">
+      <article class="snail-prompt-card sp-a">
+        <span class="sp-tag tag-a">Caracol A · Serie 1/2ⁿ</span>
+        <h4>El caracol que se cansa a la mitad</h4>
+        <p>
+          Quiere subir un escalón de <strong>1 m</strong>. El día 1 sube <strong>1/2 m</strong>,
+          el día 2 sube <strong>1/4 m</strong>, el día 3 sube <strong>1/8 m</strong>… y en general,
+          el día <em>n</em> sube <strong>1/2ⁿ m</strong> (sin resbalar). ¿Conseguirá alcanzar el
+          metro de altura?
+        </p>
+      </article>
+
+      <article class="snail-prompt-card sp-b">
+        <span class="sp-tag tag-b">Caracol B · Serie 1/n</span>
+        <h4>El caracol que frena más despacio</h4>
+        <p>
+          El día 1 sube <strong>1 m</strong>, el día 2 sube <strong>1/2 m</strong>, el día 3 sube
+          <strong>1/3 m</strong>… y el día <em>n</em> sube <strong>1/n m</strong>. Sus pasos
+          también se hacen diminutos; ¿podrá subir el muro de <strong>10 m</strong> del Problema 1?
+          ¿Y cualquier muro, por alto que sea?
+        </p>
+      </article>
+    </div>
+
+    <!-- 2. RESOLUCIÓN DIDÁCTICA GUIADA POR EL PROFESOR -->
+    <div class="didactic-walkthrough">
+      <div class="dw-header">
+        <span class="dw-chip">Resolución didáctica · Cómo guiarlo en clase</span>
+        <h3>Conectando Geometría, Análisis e Historia de las Matemáticas</h3>
+      </div>
+
+      <!-- Panel gráfico doble: Geometría + Análisis -->
+      <div class="dual-svg-grid">
+        <div class="prob-svg-frame compact">
+          <svg viewBox="0 0 380 340" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cuadrado de área 1 dividido en 1/2, 1/4, 1/8, 1/16 y 1/32 mostrando la convergencia geométrica">
+            <rect x="6" y="6" width="368" height="328" rx="16" fill="#FFFFFF" stroke="#181825" stroke-width="2.4"/>
+            <text x="190" y="30" text-anchor="middle" fill="#181825" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="700">Conexión con Geometría (Área total = 1 m)</text>
+            <rect x="70" y="48" width="120" height="240" fill="#BAE6FD" stroke="#181825" stroke-width="2"/>
+            <text x="130" y="162" text-anchor="middle" fill="#0369A1" font-family="JetBrains Mono, monospace" font-size="18" font-weight="700">1/2</text>
+            <text x="130" y="182" text-anchor="middle" fill="#0369A1" font-family="Space Grotesk, sans-serif" font-size="11" font-weight="700">Día 1</text>
+            <rect x="190" y="48" width="120" height="120" fill="#C4F554" stroke="#181825" stroke-width="2"/>
+            <text x="250" y="106" text-anchor="middle" fill="#181825" font-family="JetBrains Mono, monospace" font-size="16" font-weight="700">1/4</text>
+            <text x="250" y="124" text-anchor="middle" fill="#181825" font-family="Space Grotesk, sans-serif" font-size="10.5" font-weight="700">Día 2</text>
+            <rect x="190" y="168" width="60" height="120" fill="#FEF08A" stroke="#181825" stroke-width="2"/>
+            <text x="220" y="226" text-anchor="middle" fill="#92400E" font-family="JetBrains Mono, monospace" font-size="13.5" font-weight="700">1/8</text>
+            <text x="220" y="242" text-anchor="middle" fill="#92400E" font-family="Space Grotesk, sans-serif" font-size="9.5" font-weight="700">Día 3</text>
+            <rect x="250" y="168" width="60" height="60" fill="#FBCFE8" stroke="#181825" stroke-width="2"/>
+            <text x="280" y="202" text-anchor="middle" fill="#9D174D" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700">1/16</text>
+            <rect x="250" y="228" width="30" height="60" fill="#DDD6FE" stroke="#181825" stroke-width="1.8"/>
+            <text x="265" y="262" text-anchor="middle" fill="#5B21B6" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="700">1/32</text>
+            <rect x="280" y="228" width="30" height="30" fill="#FED7AA" stroke="#181825" stroke-width="1.6"/>
+            <rect x="280" y="258" width="30" height="30" fill="#FFF1F2" stroke="#DC2626" stroke-width="2" stroke-dasharray="3 2"/>
+            <text x="295" y="277" text-anchor="middle" fill="#DC2626" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">…</text>
+            <rect x="70" y="48" width="240" height="240" stroke="#181825" stroke-width="3"/>
+            <text x="52" y="172" text-anchor="middle" fill="#45475A" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">1</text>
+            <text x="190" y="306" text-anchor="middle" fill="#45475A" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">Siempre queda un hueco blanco = 1/2ⁿ</text>
+            <text x="190" y="323" text-anchor="middle" fill="#0369A1" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">Suma total → 1 m (nunca lo rebasa)</text>
+          </svg>
+        </div>
+        <div class="prob-svg-frame compact">
+          <svg viewBox="0 0 470 340" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Comparación de altura acumulada entre la serie geométrica 1/2^n y la armónica 1/n hasta el día 16">
+            <rect x="6" y="6" width="458" height="328" rx="16" fill="#FFFFFF" stroke="#181825" stroke-width="2.4"/>
+            <text x="235" y="30" text-anchor="middle" fill="#181825" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="700">Conexión con Análisis: Σ(1/2ⁿ) frente a Σ(1/n)</text>
+            <rect x="81.7" y="54" width="51.5" height="232" fill="#FEF9C3" fill-opacity="0.55"/>
+            <rect x="133.2" y="54" width="102.9" height="232" fill="#FFEDD5" fill-opacity="0.48"/>
+            <rect x="236.1" y="54" width="205.9" height="232" fill="#FCE7F3" fill-opacity="0.42"/>
+            <line x1="56" y1="223.8" x2="450" y2="223.8" stroke="#E2E8F0" stroke-width="1.2"/><text x="47" y="227.8" text-anchor="end" fill="#45475A" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">1 m</text><line x1="56" y1="161.6" x2="450" y2="161.6" stroke="#E2E8F0" stroke-width="1.2"/><text x="47" y="165.6" text-anchor="end" fill="#45475A" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">2 m</text><line x1="56" y1="99.3" x2="450" y2="99.3" stroke="#E2E8F0" stroke-width="1.2"/><text x="47" y="103.3" text-anchor="end" fill="#45475A" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">3 m</text><line x1="56.0" y1="54" x2="56.0" y2="286" stroke="#E2E8F0" stroke-width="1.1" stroke-dasharray="3 3"/><text x="56.0" y="303" text-anchor="middle" fill="#181825" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">d1</text><line x1="81.7" y1="54" x2="81.7" y2="286" stroke="#E2E8F0" stroke-width="1.1" stroke-dasharray="3 3"/><text x="81.7" y="303" text-anchor="middle" fill="#181825" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">d2</text><line x1="133.2" y1="54" x2="133.2" y2="286" stroke="#E2E8F0" stroke-width="1.1" stroke-dasharray="3 3"/><text x="133.2" y="303" text-anchor="middle" fill="#181825" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">d4</text><line x1="236.1" y1="54" x2="236.1" y2="286" stroke="#E2E8F0" stroke-width="1.1" stroke-dasharray="3 3"/><text x="236.1" y="303" text-anchor="middle" fill="#181825" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">d8</text><line x1="442.0" y1="54" x2="442.0" y2="286" stroke="#E2E8F0" stroke-width="1.1" stroke-dasharray="3 3"/><text x="442.0" y="303" text-anchor="middle" fill="#181825" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">d16</text>
+            <line x1="56" y1="223.8" x2="450" y2="223.8" stroke="#0284C7" stroke-width="2" stroke-dasharray="6 4"/>
+            <line x1="56" y1="48" x2="56" y2="286" stroke="#181825" stroke-width="2.2"/>
+            <line x1="56" y1="286" x2="454" y2="286" stroke="#181825" stroke-width="2.2"/>
+            <text x="47" y="290" text-anchor="end" fill="#45475A" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">0</text>
+            <text x="249" y="323" text-anchor="middle" fill="#45475A" font-family="Space Grotesk, sans-serif" font-size="10.5" font-weight="700">Días (bloques de Oresme: cada bloque suma &gt; 0,5 m)</text>
+            <text x="107.4" y="68" text-anchor="middle" fill="#92400E" font-family="JetBrains Mono, monospace" font-size="9" font-weight="700">+&gt;0,5m</text>
+            <text x="184.6" y="68" text-anchor="middle" fill="#C2410C" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700">4 días: +&gt;0,5 m</text>
+            <text x="339.1" y="68" text-anchor="middle" fill="#9D174D" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700">8 días: +&gt;0,5 m</text>
+            <polyline points="56.0,223.8 81.7,192.7 107.5,171.9 133.2,156.4 158.9,143.9 184.7,133.6 210.4,124.7 236.1,116.9 261.9,110.0 287.6,103.8 313.3,98.1 339.1,92.9 364.8,88.1 390.5,83.7 416.3,79.5 442.0,75.6" fill="none" stroke="#EA580C" stroke-width="3.2" stroke-linejoin="round"/>
+            <polyline points="56.0,254.9 81.7,239.3 107.5,231.6 133.2,227.7 158.9,225.7 184.7,224.8 210.4,224.3 236.1,224.0 261.9,223.9 287.6,223.8 313.3,223.8 339.1,223.8 364.8,223.8 390.5,223.8 416.3,223.8 442.0,223.8" fill="none" stroke="#0284C7" stroke-width="3.2" stroke-linejoin="round"/>
+            <circle cx="56.0" cy="223.8" r="3.5" fill="#EA580C" stroke="#181825" stroke-width="1.3"/><circle cx="81.7" cy="192.7" r="3.5" fill="#EA580C" stroke="#181825" stroke-width="1.3"/><circle cx="107.5" cy="171.9" r="3.5" fill="#EA580C" stroke="#181825" stroke-width="1.3"/><circle cx="133.2" cy="156.4" r="3.5" fill="#EA580C" stroke="#181825" stroke-width="1.3"/><circle cx="158.9" cy="143.9" r="3.5" fill="#EA580C" stroke="#181825" stroke-width="1.3"/><circle cx="184.7" cy="133.6" r="3.5" fill="#EA580C" stroke="#181825" stroke-width="1.3"/><circle cx="210.4" cy="124.7" r="3.5" fill="#EA580C" stroke="#181825" stroke-width="1.3"/><circle cx="236.1" cy="116.9" r="3.5" fill="#EA580C" stroke="#181825" stroke-width="1.3"/><circle cx="261.9" cy="110.0" r="3.5" fill="#EA580C" stroke="#181825" stroke-width="1.3"/><circle cx="287.6" cy="103.8" r="3.5" fill="#EA580C" stroke="#181825" stroke-width="1.3"/><circle cx="313.3" cy="98.1" r="3.5" fill="#EA580C" stroke="#181825" stroke-width="1.3"/><circle cx="339.1" cy="92.9" r="3.5" fill="#EA580C" stroke="#181825" stroke-width="1.3"/><circle cx="364.8" cy="88.1" r="3.5" fill="#EA580C" stroke="#181825" stroke-width="1.3"/><circle cx="390.5" cy="83.7" r="3.5" fill="#EA580C" stroke="#181825" stroke-width="1.3"/><circle cx="416.3" cy="79.5" r="3.5" fill="#EA580C" stroke="#181825" stroke-width="1.3"/><circle cx="442.0" cy="75.6" r="3.5" fill="#EA580C" stroke="#181825" stroke-width="1.3"/>
+            <circle cx="56.0" cy="254.9" r="3.2" fill="#0284C7" stroke="#181825" stroke-width="1.3"/><circle cx="81.7" cy="239.3" r="3.2" fill="#0284C7" stroke="#181825" stroke-width="1.3"/><circle cx="107.5" cy="231.6" r="3.2" fill="#0284C7" stroke="#181825" stroke-width="1.3"/><circle cx="133.2" cy="227.7" r="3.2" fill="#0284C7" stroke="#181825" stroke-width="1.3"/><circle cx="158.9" cy="225.7" r="3.2" fill="#0284C7" stroke="#181825" stroke-width="1.3"/><circle cx="184.7" cy="224.8" r="3.2" fill="#0284C7" stroke="#181825" stroke-width="1.3"/><circle cx="210.4" cy="224.3" r="3.2" fill="#0284C7" stroke="#181825" stroke-width="1.3"/><circle cx="236.1" cy="224.0" r="3.2" fill="#0284C7" stroke="#181825" stroke-width="1.3"/><circle cx="261.9" cy="223.9" r="3.2" fill="#0284C7" stroke="#181825" stroke-width="1.3"/><circle cx="287.6" cy="223.8" r="3.2" fill="#0284C7" stroke="#181825" stroke-width="1.3"/><circle cx="313.3" cy="223.8" r="3.2" fill="#0284C7" stroke="#181825" stroke-width="1.3"/><circle cx="339.1" cy="223.8" r="3.2" fill="#0284C7" stroke="#181825" stroke-width="1.3"/><circle cx="364.8" cy="223.8" r="3.2" fill="#0284C7" stroke="#181825" stroke-width="1.3"/><circle cx="390.5" cy="223.8" r="3.2" fill="#0284C7" stroke="#181825" stroke-width="1.3"/><circle cx="416.3" cy="223.8" r="3.2" fill="#0284C7" stroke="#181825" stroke-width="1.3"/><circle cx="442.0" cy="223.8" r="3.2" fill="#0284C7" stroke="#181825" stroke-width="1.3"/>
+            <!-- Etiquetas en zonas despejadas sin tocar las curvas -->
+            <rect x="268" y="144" width="172" height="36" rx="8" fill="#FFF7ED" stroke="#EA580C" stroke-width="1.8"/>
+            <text x="354" y="159" text-anchor="middle" fill="#C2410C" font-family="Space Grotesk, sans-serif" font-size="10.5" font-weight="700">Caracol B · Σ(1/n)</text>
+            <text x="354" y="172" text-anchor="middle" fill="#9A3412" font-family="JetBrains Mono, monospace" font-size="9.2">Día 16: 3,38 m (sin techo)</text>
+
+            <rect x="268" y="236" width="172" height="36" rx="8" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.8"/>
+            <text x="354" y="251" text-anchor="middle" fill="#0369A1" font-family="Space Grotesk, sans-serif" font-size="10.5" font-weight="700">Caracol A · Σ(1/2ⁿ)</text>
+            <text x="354" y="264" text-anchor="middle" fill="#075985" font-family="JetBrains Mono, monospace" font-size="9.2">Techo = 1 m (converge)</text>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Bloques de guía docente -->
+      <div class="teacher-steps-stack">
+        <article class="t-step-card ts-geo">
+          <span class="ts-pill pill-geo">Paso 1 · Conexión con la Geometría (Caracol A · 1/2ⁿ)</span>
+          <h4>Cambiar el punto de vista: mirar lo que falta en vez de lo recorrido</h4>
+          <p>
+            En clase empezaríamos dejando que el alumnado sume las primeras fracciones
+            (<code>1/2 + 1/4 = 3/4</code>; <code>+ 1/8 = 7/8</code>; <code>+ 1/16 = 15/16</code>)
+            para que conjeture el patrón. Después trasladamos el problema a la <strong>geometría</strong>
+            dibujando en la pizarra un <strong>cuadrado de área 1</strong>: cada día pintamos
+            exactamente la mitad de la superficie que quedaba en blanco.
+          </p>
+          <p>
+            Al verlo dibujado, la conclusión cae por su propio peso sin fórmulas universitarias:
+            tras el día <em>n</em>, el área total pintada es <code>1 − 1/2ⁿ</code> y siempre queda
+            un hueco blanco de tamaño <code>1/2ⁿ</code>. Nunca sobrepasa el cuadrado, pero las áreas
+            lo rellenan cada vez más: la suma <strong>converge a 1</strong>.
+          </p>
+        </article>
+
+        <article class="t-step-card ts-zeno">
+          <span class="ts-pill pill-zeno">Paso 2 · Conexión con el Análisis y la Paradoja de Zenón</span>
+          <h4>Por qué «acercarse a cero» no basta para frenar una suma infinita</h4>
+          <p>
+            Aquí introducimos a la clase la famosa <strong>paradoja de Zenón</strong> (para recorrer
+            un metro primero debes recorrer la mitad, luego la mitad de lo que queda, luego la mitad
+            de eso…): parece paradójico sumar infinitos trozos positivos y obtener una altura finita
+            (1 m). Sin embargo, el error habitual al intuir el análisis es sacar la conclusión
+            contraria y pensar que <em>siempre</em> que los pasos se acercan a cero la suma se
+            estanca.
+          </p>
+          <p>
+            Para romper esa falsa creencia presentamos al <strong>Caracol B (1/n)</strong>: en el
+            día 100 apenas sube 1 cm y en el día 1000 solo 1 mm, pero, sorprendentemente, <strong>ese
+            freno no es lo bastante rápido para detenerlo</strong>.
+          </p>
+        </article>
+
+        <article class="t-step-card ts-oresme">
+          <span class="ts-pill pill-oresme">Paso 3 · El truco de agrupar sumas parciales en 1/n (cotas de tiempo)</span>
+          <h4>Lento, pero sin parar: demostración práctica al alcance de 2.º de ESO</h4>
+          <p>
+            Sin recurrir a demostraciones formales de análisis, enseñamos a clase el truco medieval
+            de <strong>Nicole Oresme</strong>: agrupar los días en paquetes cuyo tamaño se duplica
+            y sustituir cada fracción del paquete por la más pequeña del grupo:
+          </p>
+
+          <div class="oresme-blocks">
+            <div class="ob-item">
+              <span>Día 1</span>
+              <code>1</code>
+              <strong>= 1 m</strong>
+            </div>
+            <div class="ob-item">
+              <span>Día 2</span>
+              <code>1/2</code>
+              <strong>= 0,5 m</strong>
+            </div>
+            <div class="ob-item">
+              <span>Días 3–4 (2 días)</span>
+              <code>1/3 + 1/4 &gt; 1/4 + 1/4</code>
+              <strong>&gt; 0,5 m</strong>
+            </div>
+            <div class="ob-item">
+              <span>Días 5–8 (4 días)</span>
+              <code>1/5 + … + 1/8 &gt; 4 · (1/8)</code>
+              <strong>&gt; 0,5 m</strong>
+            </div>
+            <div class="ob-item">
+              <span>Días 9–16 (8 días)</span>
+              <code>1/9 + … + 1/16 &gt; 8 · (1/16)</code>
+              <strong>&gt; 0,5 m</strong>
+            </div>
+          </div>
+
+          <p style="margin-top: 12px;">
+            Cada nuevo bloque nos garantiza <strong>más de medio metro adicional</strong>. Con solo
+            multiplicar por 2, el alumnado puede calcular <strong>cotas seguras de tiempo</strong>
+            (tras <code>2ᵏ</code> días el caracol supera siempre <code>1 + k/2</code> metros):
+          </p>
+
+          <div class="cycle-table-wrap" style="margin-top: 10px;">
+            <table class="cycle-table">
+              <thead>
+                <tr>
+                  <th>Altura objetivo</th>
+                  <th>Bloques necesarios (k)</th>
+                  <th>Cota garantizada (agrupando sumas)</th>
+                  <th>Día exacto real</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th>Superar 2 m</th>
+                  <td>k = 2</td>
+                  <td>Antes o en el día 2² = <strong>4 días</strong></td>
+                  <td>Día 4 (2,08 m)</td>
+                </tr>
+                <tr>
+                  <th>Superar 3 m</th>
+                  <td>k = 4</td>
+                  <td>Antes o en el día 2⁴ = <strong>16 días</strong></td>
+                  <td>Día 11 (3,02 m)</td>
+                </tr>
+                <tr>
+                  <th>Superar 4 m</th>
+                  <td>k = 6</td>
+                  <td>Antes o en el día 2⁶ = <strong>64 días</strong></td>
+                  <td>Día 31 (4,03 m)</td>
+                </tr>
+                <tr class="ct-highlight">
+                  <th>Muro de 10 m</th>
+                  <td>k = 18</td>
+                  <td>Con seguridad antes del día 2¹⁸ = <strong>262 144 días</strong></td>
+                  <td><strong>Día 12 367</strong> (~34 años)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p style="margin-top: 10px;">
+            <strong>Mensaje clave para el aula:</strong> el Caracol B va desesperadamente lento,
+            pero <strong>no tiene techo</strong>; para cualquier muro finito que inventemos, siempre
+            existe una cota de tiempo finita en la que lo supera.
+          </p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 05 · DIAPOSITIVA 7: RETO DE REFUERZO · CASO 2 (CONVERGENCIA VS LLEGAR) ================= -->
+<section id="problema-caracol-infinito-2" class="content-section tex-diagonal prob-slide-7" data-section-name="05 · Reto 2: Llegar vs Converger" data-section-color="#7c3aed" data-nav-id="problemas">
+  <div class="section-inner">
+    <div class="section-head">
+      <span class="section-kicker prob-kicker-violet">05 · Extensión de refuerzo 2.º ESO · Caso 2</span>
+      <h2 class="section-title">Subir y resbalar cada vez menos: «llegar» frente a «converger»</h2>
+      <p class="section-lead">
+        Un problema de refuerzo que recupera los ciclos día/noche del Problema 1 y reutiliza la
+        serie <strong>1/2ⁿ</strong> del Caso 1 para trabajar la distinción más profunda del
+        infinito: no llegar en tiempo finito frente a converger a un límite.
+      </p>
+    </div>
+
+    <!-- 1. PLANTEAMIENTO DIDÁCTICO -->
+    <article class="teacher-brief-card tb-violet">
+      <div class="tb-head">
+        <span class="tb-badge tb-badge-violet">Planteamiento didáctico · Actividad de refuerzo</span>
+        <h3>Reconocer un problema conocido escondido bajo un enunciado nuevo</h3>
+      </div>
+      <p>
+        En la etapa de <strong>continuación del problema</strong> del PCM buscamos vincular
+        problemas nuevos con resultados ya descubiertos. Una vez comprendido el Caso 1, este
+        segundo reto devuelve al caracol sus <strong>subidas diurnas y resbalones nocturnos</strong>
+        para que el alumnado descubra que, detrás del vaivén, vuelve a aparecer la serie
+        <strong>1/2ⁿ</strong> (simplemente desplazada al sumar 3 desde el principio) y comprenda con
+        claridad la frontera entre <em>alcanzar una meta en tiempo finito</em> y <em>converger en
+        el infinito</em>.
+      </p>
+    </article>
+
+    <!-- Enunciado -->
+    <div class="prob-statement-card ps-violet-border">
+      <div class="prob-meta-bar">
+        <span class="prob-meta-pill pm-level">Nivel: 2.º de ESO (Refuerzo y profundización)</span>
+        <span class="prob-meta-pill pm-tools">Conexión: Problema 1 (dientes de sierra) + Caso 1 (serie 1/2ⁿ)</span>
+      </div>
+      <blockquote class="prob-enunciado">
+        Un caracol intenta subir un muro de <strong>4 m</strong>. El primer día trepa
+        <strong>3 m</strong> y por la noche resbala <strong>1 m</strong>. Cada jornada siguiente
+        está más cansado y tanto su subida diurna como su resbalón nocturno se reducen a la
+        <strong>mitad</strong> (Día 2: +1,5 m / −0,5 m; Día 3: +0,75 m / −0,25 m…).
+        <strong>¿Consigue llegar a la cima de 4 m?</strong>
+      </blockquote>
+    </div>
+
+    <!-- 2. RESOLUCIÓN DIDÁCTICA -->
+    <article class="prob-graph-stage stage-violet">
+      <div class="ps-head" style="margin-bottom: 14px;">
+        <span class="ps-num ps-num-violet">01</span>
+        <div>
+          <span class="ps-pcm-tag">Resolución guiada en el aula · Dientes de sierra y patrón</span>
+          <h3>Descubrir la serie 1/2ⁿ escondida en los máximos diarios</h3>
+        </div>
+      </div>
+
+      <p class="prob-stage-intro">
+        Invitamos al alumnado a repetir la estrategia ganadora del Problema 1: anotar las alturas
+        por medios días y trazar la gráfica en dientes de sierra. Al observar solo los
+        <strong>picos diurnos</strong> (los momentos en los que el caracol está más alto), salta a
+        la vista la conexión exacta con el Caso 1:
+      </p>
+
+      <div class="cycle-table-wrap">
+        <table class="cycle-table">
+          <thead>
+            <tr>
+              <th>Jornada</th>
+              <th>Día 1</th>
+              <th>Día 2</th>
+              <th>Día 3</th>
+              <th>Día 4</th>
+              <th>Día 5</th>
+              <th>Día <em>n</em></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th>Subida / Resbalón</th>
+              <td>+3 / −1</td>
+              <td>+1,5 / −0,5</td>
+              <td>+0,75 / −0,25</td>
+              <td>+0,375 / −0,125</td>
+              <td>+0,1875 / −0,0625</td>
+              <td>+3/2ⁿ⁻¹ / −1/2ⁿ⁻¹</td>
+            </tr>
+            <tr class="ct-highlight">
+              <th>Pico diario (máximo)</th>
+              <td><strong>3 m</strong></td>
+              <td><strong>3,5 m</strong> (3 + 1/2)</td>
+              <td><strong>3,75 m</strong> (3 + 1/2 + 1/4)</td>
+              <td><strong>3,875 m</strong> (3 + … + 1/8)</td>
+              <td><strong>3,9375 m</strong></td>
+              <td><strong>4 − 1/2ⁿ⁻¹ m</strong></td>
+            </tr>
+            <tr>
+              <th>Altura tras resbalar</th>
+              <td>2 m</td>
+              <td>3 m</td>
+              <td>3,5 m</td>
+              <td>3,75 m</td>
+              <td>3,875 m</td>
+              <td>4 − 1/2ⁿ⁻² m</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="prob-stage-intro" style="margin-top: 14px;">
+        Aquí aparece el momento de refuerzo clave: la altura máxima del día <em>n</em> no es más que
+        <strong>3 + (1/2 + 1/4 + 1/8 + … + 1/2ⁿ⁻¹)</strong>. Como el alumnado ya comprobó con el
+        cuadrado unidad del Caso 1 que ese paréntesis se acerca a 1 pero siempre deja un hueco de
+        <code>1/2ⁿ⁻¹</code>, deduce de inmediato que la altura máxima es <code>4 − 1/2ⁿ⁻¹</code> y
+        que la gráfica se aplasta progresivamente contra la recta horizontal <strong>y = 4 m</strong>.
+      </p>
+
+      <div class="prob-svg-frame">
+        <svg viewBox="0 0 860 355" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Gráfica en dientes de sierra decrecientes acercándose al límite de 4 metros sin llegar a tocarlo en tiempo finito">
+            <rect x="6" y="6" width="848" height="343" rx="16" fill="#FFFFFF" stroke="#181825" stroke-width="2.4"/>
+            <line x1="78" y1="298" x2="824" y2="298" stroke="#E2E8F0" stroke-width="1.2"/><text x="66" y="302" text-anchor="end" fill="#45475A" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">0 m</text><line x1="78" y1="242" x2="824" y2="242" stroke="#E2E8F0" stroke-width="1.2"/><text x="66" y="246" text-anchor="end" fill="#45475A" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">1 m</text><line x1="78" y1="186" x2="824" y2="186" stroke="#E2E8F0" stroke-width="1.2"/><text x="66" y="190" text-anchor="end" fill="#45475A" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">2 m</text><line x1="78" y1="130" x2="824" y2="130" stroke="#E2E8F0" stroke-width="1.2"/><text x="66" y="134" text-anchor="end" fill="#45475A" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">3 m</text><line x1="78" y1="74" x2="824" y2="74" stroke="#E2E8F0" stroke-width="1.2"/><text x="66" y="78" text-anchor="end" fill="#45475A" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">4 m</text><line x1="78" y1="42" x2="78" y2="298" stroke="#F1F5F9" stroke-width="1"/><text x="78" y="317" text-anchor="middle" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">0</text><line x1="144" y1="42" x2="144" y2="298" stroke="#F1F5F9" stroke-width="1"/><text x="144" y="317" text-anchor="middle" fill="#065F46" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">D1</text><line x1="210" y1="42" x2="210" y2="298" stroke="#F1F5F9" stroke-width="1"/><text x="210" y="317" text-anchor="middle" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">N1</text><line x1="276" y1="42" x2="276" y2="298" stroke="#F1F5F9" stroke-width="1"/><text x="276" y="317" text-anchor="middle" fill="#065F46" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">D2</text><line x1="342" y1="42" x2="342" y2="298" stroke="#F1F5F9" stroke-width="1"/><text x="342" y="317" text-anchor="middle" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">N2</text><line x1="408" y1="42" x2="408" y2="298" stroke="#F1F5F9" stroke-width="1"/><text x="408" y="317" text-anchor="middle" fill="#065F46" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">D3</text><line x1="474" y1="42" x2="474" y2="298" stroke="#F1F5F9" stroke-width="1"/><text x="474" y="317" text-anchor="middle" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">N3</text><line x1="540" y1="42" x2="540" y2="298" stroke="#F1F5F9" stroke-width="1"/><text x="540" y="317" text-anchor="middle" fill="#065F46" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">D4</text><line x1="606" y1="42" x2="606" y2="298" stroke="#F1F5F9" stroke-width="1"/><text x="606" y="317" text-anchor="middle" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">N4</text><line x1="672" y1="42" x2="672" y2="298" stroke="#F1F5F9" stroke-width="1"/><text x="672" y="317" text-anchor="middle" fill="#065F46" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">D5</text><line x1="738" y1="42" x2="738" y2="298" stroke="#F1F5F9" stroke-width="1"/><text x="738" y="317" text-anchor="middle" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">N5</text><line x1="804" y1="42" x2="804" y2="298" stroke="#F1F5F9" stroke-width="1"/><text x="804" y="317" text-anchor="middle" fill="#065F46" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">D6</text>
+
+            <!-- Banda de aproximación cerca de 4 m -->
+            <rect x="78" y="74.0" width="746" height="16.8" fill="#DCFCE7" fill-opacity="0.45"/>
+
+            <!-- Línea de convergencia (4 m) -->
+            <line x1="78" y1="74.0" x2="824" y2="74.0" stroke="#4F46E5" stroke-width="2.8" stroke-dasharray="8 5"/>
+            <rect x="86" y="30" width="266" height="24" rx="7" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.8"/>
+            <text x="219" y="46" text-anchor="middle" fill="#3730A3" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">Cima = 4 m (límite de convergencia)</text>
+
+            <!-- Nota resumen en zona despejada -->
+            <rect x="506" y="142" width="310" height="46" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="1.8"/>
+            <text x="661" y="161" text-anchor="middle" fill="#92400E" font-family="Space Grotesk, sans-serif" font-size="11.2" font-weight="700">Picos: 3 + (1/2 + 1/4 + 1/8 + …) = 4 − 1/2ⁿ⁻¹</text>
+            <text x="661" y="177" text-anchor="middle" fill="#B45309" font-family="JetBrains Mono, monospace" font-size="9.7">Día 8 &gt; 3,99 m · Día 11 &gt; 3,999 m · Nunca toca 4</text>
+
+            <!-- Ejes -->
+            <line x1="78" y1="30" x2="78" y2="298" stroke="#181825" stroke-width="2.4"/>
+            <line x1="78" y1="298" x2="828" y2="298" stroke="#181825" stroke-width="2.4"/>
+            <text x="441.0" y="337" text-anchor="middle" fill="#45475A" font-family="Space Grotesk, sans-serif" font-size="11.5" font-weight="700">Ciclos día / noche con esfuerzo decreciente a la mitad (el caracol se aproxima a 4 m sin cesar)</text>
+
+            <line x1="78" y1="298.0" x2="144" y2="130.0" stroke="#059669" stroke-width="3.2" stroke-linecap="round"/><line x1="144" y1="130.0" x2="210" y2="186.0" stroke="#EF4444" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="6 4"/><line x1="210" y1="186.0" x2="276" y2="102.0" stroke="#059669" stroke-width="3.2" stroke-linecap="round"/><line x1="276" y1="102.0" x2="342" y2="130.0" stroke="#EF4444" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="6 4"/><line x1="342" y1="130.0" x2="408" y2="88.0" stroke="#059669" stroke-width="3.2" stroke-linecap="round"/><line x1="408" y1="88.0" x2="474" y2="102.0" stroke="#EF4444" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="6 4"/><line x1="474" y1="102.0" x2="540" y2="81.0" stroke="#059669" stroke-width="3.2" stroke-linecap="round"/><line x1="540" y1="81.0" x2="606" y2="88.0" stroke="#EF4444" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="6 4"/><line x1="606" y1="88.0" x2="672" y2="77.5" stroke="#059669" stroke-width="3.2" stroke-linecap="round"/><line x1="672" y1="77.5" x2="738" y2="81.0" stroke="#EF4444" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="6 4"/><line x1="738" y1="81.0" x2="804" y2="75.8" stroke="#059669" stroke-width="3.2" stroke-linecap="round"/>
+            <circle cx="78" cy="298.0" r="4.8" fill="#38BDF8" stroke="#181825" stroke-width="2"/><circle cx="144" cy="130.0" r="4.8" fill="#10B981" stroke="#181825" stroke-width="2"/><text x="144" y="119.0" text-anchor="middle" fill="#065F46" font-family="JetBrains Mono, monospace" font-size="10.2" font-weight="700">3</text><circle cx="210" cy="186.0" r="4.8" fill="#FCA5A5" stroke="#181825" stroke-width="2"/><text x="210" y="203.0" text-anchor="middle" fill="#B91C1C" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">2</text><circle cx="276" cy="102.0" r="4.8" fill="#10B981" stroke="#181825" stroke-width="2"/><text x="276" y="91.0" text-anchor="middle" fill="#065F46" font-family="JetBrains Mono, monospace" font-size="10.2" font-weight="700">3,5</text><circle cx="342" cy="130.0" r="4.8" fill="#FCA5A5" stroke="#181825" stroke-width="2"/><text x="342" y="147.0" text-anchor="middle" fill="#B91C1C" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">3</text><circle cx="408" cy="88.0" r="4.8" fill="#10B981" stroke="#181825" stroke-width="2"/><line x1="408" y1="82.0" x2="408" y2="60.0" stroke="#059669" stroke-width="1.2" stroke-dasharray="2 2"/><text x="408" y="56.0" text-anchor="middle" fill="#065F46" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">3,75</text><circle cx="474" cy="102.0" r="4.8" fill="#FCA5A5" stroke="#181825" stroke-width="2"/><text x="474" y="119.0" text-anchor="middle" fill="#B91C1C" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">3,5</text><circle cx="540" cy="81.0" r="4.8" fill="#10B981" stroke="#181825" stroke-width="2"/><line x1="540" y1="75.0" x2="540" y2="60.0" stroke="#059669" stroke-width="1.2" stroke-dasharray="2 2"/><text x="540" y="56.0" text-anchor="middle" fill="#065F46" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">3,875</text><circle cx="606" cy="88.0" r="4.8" fill="#FCA5A5" stroke="#181825" stroke-width="2"/><circle cx="672" cy="77.5" r="4.8" fill="#10B981" stroke="#181825" stroke-width="2"/><line x1="672" y1="71.5" x2="672" y2="60.0" stroke="#059669" stroke-width="1.2" stroke-dasharray="2 2"/><text x="672" y="56.0" text-anchor="middle" fill="#065F46" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">3,938</text><circle cx="738" cy="81.0" r="4.8" fill="#FCA5A5" stroke="#181825" stroke-width="2"/><circle cx="804" cy="75.8" r="4.8" fill="#10B981" stroke="#181825" stroke-width="2"/><line x1="804" y1="69.8" x2="804" y2="60.0" stroke="#059669" stroke-width="1.2" stroke-dasharray="2 2"/><text x="804" y="56.0" text-anchor="middle" fill="#065F46" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">3,969</text>
+          </svg>
+      </div>
+    </article>
+
+    <!-- BLOQUE DESTACADO: SEPARAR "LLEGAR" DE "CONVERGER" -->
+    <div class="infinity-contrast-card">
+      <div class="ic-head">
+        <span class="ic-pill">Clave conceptual en el aula · Trabajar con el infinito</span>
+        <h3>Diferenciar «que el caracol llegue» de «la convergencia de la serie»</h3>
+        <p>
+          Al terminar la gráfica, es fundamental ayudar al alumnado a no confundir dos preguntas
+          que parecen iguales pero significan cosas muy distintas en matemáticas:
+        </p>
+      </div>
+
+      <div class="ic-columns">
+        <article class="ic-col ic-no">
+          <span class="ic-badge badge-no">Tiempo finito · ¿Llega el caracol?</span>
+          <h4>No llega: le «falta tiempo»</h4>
+          <p>
+            Si preguntamos en qué día exacto pisa el borde de los 4 m, la respuesta es
+            <strong>en ninguno</strong>. Sea cual sea el día finito <em>n</em> que miremos, al
+            caracol todavía le faltan <code>1/2ⁿ⁻¹</code> metros para tocar la cima. Para completar
+            todos los pasos necesitaría un <strong>tiempo infinito</strong>.
+          </p>
+        </article>
+
+        <article class="ic-col ic-yes">
+          <span class="ic-badge badge-yes">Concepto de convergencia · ¿Hacia dónde converge?</span>
+          <h4>Si tuviera tiempo infinito llegaría a 4 m</h4>
+          <p>
+            Decir que la serie <strong>converge a 4</strong> significa algo mucho más preciso y
+            fácil de comprobar en clase: <strong>para cualquier altura cercana a 4 que yo elija
+            —por pegada que esté a la cima—, siempre existe un tiempo finito en el que el caracol
+            la consigue superar</strong>:
+          </p>
+          <ul class="ic-checks">
+            <li>¿A menos de <strong>1 cm</strong> (3,99 m)? Lo consigue el <strong>día 8</strong> (3,9922 m).</li>
+            <li>¿A menos de <strong>1 mm</strong> (3,999 m)? Lo consigue el <strong>día 11</strong> (3,9990 m).</li>
+            <li>¿A menos de una millonésima de metro? Basta esperar hasta el <strong>día 21</strong>.</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="ic-takeaway">
+        <strong>Idea fuerza para cerrar el bloque del caracol:</strong> en tiempo finito el caracol
+        nunca pisa el 4, pero ninguna barrera por debajo de 4 puede detenerlo. Separar el
+        <em>llegar en un instante concreto</em> de la <em>convergencia al acercarse tanto como
+        queramos</em> siembra en 2.º de ESO la intuición auténtica del concepto de límite.
+      </div>
+    </div>
+  </div>
+</section>
